@@ -55,8 +55,8 @@ The copyright of the lecture materials belongs to the National Institute for Bas
 
 UNIX 環境の構築に関する資料
 
-  * [Mac UNIX環境構築ガイド]()
-  * [Windows UNIX環境構築ガイド]()
+  * [Mac UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/documents/terminal.pdf)
+  * [Windows UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/documents/WSL.pdf)
 
 ### Web links
 
