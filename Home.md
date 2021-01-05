@@ -21,7 +21,7 @@
 カラー版 PDF
 
 * [RNA-seq 入門 概論 (Overview)]()
-* [NGS 基本フォーマットとツール 復習と補足 ()
+* [NGS 基本フォーマットとツール 復習と補足 (NGS format and tools)]()
     * [回答]()
 * [NGS 基本ツール：IGV (NGS basic tools: IGV)]()
 * [RNA-seq の解析パイプライン：基礎 (RNA-seq analysis pipeline: Basics)]()
