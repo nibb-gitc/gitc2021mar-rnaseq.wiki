@@ -12,9 +12,9 @@ RNA-seqの主な目的を、2つ挙げなさい。
 
 トレーニングコースでのほとんどの操作はUNIX環境のコマンドラインで行います。UNIXのコマンドライン操作に慣れ、基本的なコマンドは把握しておいて下さい。トレーニングコース準備編のUNIX入門を全て把握する事が理想ではありますが、短期間で完全にマスターする事は困難です。本コース受講に際しては、最低限以下の内容までは把握して臨んでください。
 
-* [UNIX入門（コーステキスト）]()
+* [UNIX入門（コーステキスト）](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/1_UNIX.pdf)
 
-1. UNIXの階層型ディレクトリの構造を理解する。（[PDF版UNIXコーステキスト]() p9-14上に該当）
+1. UNIXの階層型ディレクトリの構造を理解する。（[UNIX入門（コーステキスト）](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/1_UNIX.pdf) p.7-10上に該当）
 
 2. 次のコマンドに習熟しておく。テキストの該当ページを参照。
 
@@ -31,9 +31,9 @@ less, cat, head, tail, wc, grep
 
 コースではRを使った解析を行います。Rの基本的な操作に慣れておいてください。
 
-習熟度の目安としては、plotによる散布図の作製まで（[PDF版R入門コーステキスト]() p1-40上に該当）は最低限マスターしておくこと。
+習熟度の目安としては、plotによる散布図の作製まで（[R入門 コーステキスト](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/2_R.pdf) p.1-40上に該当）は最低限マスターしておくこと。
 
-* [R入門（コーステキスト）]()
+* [R入門 コーステキスト](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/2_R.pdf)
 
 ## 統計学に関する宿題
 
@@ -69,4 +69,4 @@ library(edgeR)
 
 IGV (NGSデータ可視化ソフトウェア)実習は自身で用意しているパソコンを使って行います。
 
-* 用意したパソコンにIGVをインストールし、起動を確認せよ。詳細は、[セットアップのページ]()を参照のこと。
+* 用意したパソコンにIGVをインストールし、起動を確認せよ。詳細は、[セットアップのページ](https://github.com/nibb-gitc/gitc2021mar-rnaseq/wiki/setup)を参照のこと。
