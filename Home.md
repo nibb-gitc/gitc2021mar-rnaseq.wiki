@@ -6,6 +6,15 @@
 
 [公式HP@基生研](https://www.nibb.ac.jp/gitc/2020-3rd/)
 
+### オンライン受講のための環境構築
+
+* [[環境構築|setup]] 
+
+* [[接続確認|connection-test]] 
+
+* [[オンラインマニュアル|manual]]
+
+
 ## 宿題
 
 受講生の方は以下の宿題を終わらせてトレーニングコースにのぞんで下さい。
@@ -41,10 +50,7 @@ The copyright of the lecture materials belongs to the National Institute for Bas
 
 ### サンプルデータ
 
-* [sample_data](
-
-
-
+* [sample_data]()
 
 ## 参考
 
@@ -111,14 +117,6 @@ Rの基礎とプログラミング技法(丸善出版)  U.リゲス著　石田�
 
 ## その他
 [[Tips]]
-
-### オンライン受講のための環境構築
-
-* [[環境構築|setup]] 
-
-* [[接続確認|connection-test]] 
-
-* [[オンラインマニュアル|manual]]
 
 ## アンケート
 
