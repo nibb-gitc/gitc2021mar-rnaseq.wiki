@@ -49,14 +49,14 @@ The copyright of the lecture materials belongs to the National Institute for Bas
 
 ## 参考
 
-### UNIX/R 入門
+### NGS解析入門
 
   * [NIBB GITC 2020年11月 NGS解析入門](https://github.com/nibb-unix/gitc202011-unix)
 
 UNIX 環境の構築に関する資料
 
-  * [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/terminal.pdf)
-  * [Windows UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2020feb-rnaseq/blob/master/documents/WSL.pdf)
+  * [Mac UNIX環境構築ガイド]()
+  * [Windows UNIX環境構築ガイド]()
 
 ### Web links
 
