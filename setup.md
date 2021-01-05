@@ -34,9 +34,9 @@
   * VPN接続（Mac, Windows どちらも必須）
     * 基礎生物学研究所内の計算サーバにログインする前に、まず「VPN接続」と呼ばれる特別な接続を基礎生物学研究所に対して実行する必要があります。詳細につきましては受講生の皆様にメールでご連絡いたします。
   * MacOS
-    * OS標準の"ターミナル.app"を使用します。以下の[ドキュメント](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/documents/terminal.pdf) を参考にして、Command Line Tools のインストールまでを終えておいて下さい。
+    * OS標準の"ターミナル.app"を使用します。<br>以下の[ドキュメント](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/documents/terminal.pdf) を参考にして、Command Line Tools のインストールまでを終えておいて下さい。
   * Windows10
-    * Windows Subsystem for Linux および Windows Terminal を使用します。以下の[ドキュメント](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/documents/WSL.pdf)を参考にして、Windows Terminal までのインストールを終えておいて下さい。
+    * Windows Subsystem for Linux および Windows Terminal を使用します。<br>以下の[ドキュメント](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/documents/WSL.pdf)を参考にして、Windows Terminal までのインストールを終えておいて下さい。
 
 ## デュアルディスプレイの推奨
 * 本講習は一般的なノートPCでも受講いただけますが、下記の環境であるとより一層受講しやすくなります。
