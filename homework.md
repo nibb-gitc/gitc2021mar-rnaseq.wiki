@@ -64,8 +64,8 @@ library(edgeR)
 * [問題資料(未リンク)]()
 
 * 参考資料
-    + [NGS基本データフォーマット（コーステキスト）(未リンク)]()
-    + [クオリティコントロールとNGS基本ツール（コーステキスト）(未リンク)]()
+    + [NGS基本データフォーマット（コーステキスト）(https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/4_format.pdf)]()
+    + [クオリティコントロールとNGS基本ツール（コーステキスト）(https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/5_NGS.pdf)]()
 
 ## IGV に関する宿題
 
