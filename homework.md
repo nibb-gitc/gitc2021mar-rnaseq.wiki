@@ -59,13 +59,12 @@ library(edgeR)
 
 ## NGS基本フォーマット・基本ツールに関する宿題
 
-以下の問題資料中で空欄となっているデータフォーマット名を埋めて完成させて下さい。この資料はコース中に使います。
-
+以下の問題資料中で空欄となっているデータフォーマット名を埋めて完成させて下さい。
 * [問題資料(未リンク)]()
 
 * 参考資料
-    + [NGS基本データフォーマット（コーステキスト）](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/4_format.pdf)
-    + [クオリティコントロールとNGS基本ツール（コーステキスト）](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/5_NGS.pdf)
+    + [NGS基本データフォーマット（2020 NGS解析入門コーステキスト）](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/4_format.pdf)
+    + [クオリティコントロールとNGS基本ツール（2020 NGS解析入門コーステキスト）](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/5_NGS.pdf)
 
 ## IGV に関する宿題
 
