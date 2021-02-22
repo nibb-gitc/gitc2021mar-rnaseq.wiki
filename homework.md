@@ -29,6 +29,21 @@ less, cat, head, tail, wc, grep
 
 3. リダイレクト、パイプの使い方を習熟しておく（実習21, 22）
 
+## NGS基本フォーマット・基本ツールに関する宿題
+
+以下の問題資料中で空欄となっているデータフォーマット名を埋めて完成させて下さい。
+* [問題資料](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/documents/homework_ngs2021.pdf)
+
+* 参考資料
+    + [NGS基本データフォーマット（2020 NGS解析入門コーステキスト）](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/4_format.pdf)
+    + [クオリティコントロールとNGS基本ツール（2020 NGS解析入門コーステキスト）](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/5_NGS.pdf)
+
+## IGV に関する宿題
+
+IGV (NGSデータ可視化ソフトウェア)実習は自身で用意しているパソコンを使って行います。
+
+* 用意したパソコンにIGVをインストールし、起動を確認せよ。詳細は、[セットアップのページ](https://github.com/nibb-gitc/gitc2021mar-rnaseq/wiki/setup)を参照のこと。
+
 ## Rに関する宿題
 
 コースではRを使った解析を行います。Rの基本的な操作に慣れておいてください。
@@ -57,17 +72,4 @@ library(edgeR)
 ```
 もしくは、類する出力が得られることを確認しなさい。
 
-## NGS基本フォーマット・基本ツールに関する宿題
 
-以下の問題資料中で空欄となっているデータフォーマット名を埋めて完成させて下さい。
-* [問題資料](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/documents/homework_ngs2021.pdf)
-
-* 参考資料
-    + [NGS基本データフォーマット（2020 NGS解析入門コーステキスト）](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/4_format.pdf)
-    + [クオリティコントロールとNGS基本ツール（2020 NGS解析入門コーステキスト）](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/5_NGS.pdf)
-
-## IGV に関する宿題
-
-IGV (NGSデータ可視化ソフトウェア)実習は自身で用意しているパソコンを使って行います。
-
-* 用意したパソコンにIGVをインストールし、起動を確認せよ。詳細は、[セットアップのページ](https://github.com/nibb-gitc/gitc2021mar-rnaseq/wiki/setup)を参照のこと。
