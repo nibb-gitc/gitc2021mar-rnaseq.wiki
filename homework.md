@@ -73,4 +73,4 @@ library(edgeR)
 
 ## Gene Ontology に関する宿題
 
-Gene Ontology (GO) において扱われる、遺伝子の機能に関わる３つの側面とは何か、調べなさい。"Cell communication" は、その３つのうちどれになるかを考えなさい。
+Gene Ontology (GO) において扱われる、遺伝子の機能に関わる３つの側面とは何か、調べなさい。"Signal transduction" は、その３つのうちどれになるかを考えなさい。
