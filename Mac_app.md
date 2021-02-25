@@ -20,6 +20,7 @@ brew install fastqc
 brew install seqkit
 brew install cutadapt
 brew install sratoolkit
+brew install samtools
 ```
 
 5. Homebrew を用いて python3系をインストール
