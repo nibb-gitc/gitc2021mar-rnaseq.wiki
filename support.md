@@ -10,6 +10,6 @@
 * [Windows UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/documents/WSL.pdf)
 
 ## 解析用ソフトウェアを自身のPCにインストールする方法
-#### （受講時に必須ではありません）
+#### （聴講生の方はこちらの準備をお願いします。）
 * [[Mac|Mac_app]]
 * [[Windows|Win_app]]
