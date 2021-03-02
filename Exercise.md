@@ -1,28 +1,28 @@
 ## 演習問題
 
-### NGS一般
-* [[ex8]] -- NGS基礎復習問題集 [Uchiyama]
-* [[ex15]] -- IGV [Yamaguchi]
+### NGS一般 1, 2
+* [[ex8]] -- NGS基礎復習問題集 [Uchiyama] => ex101
+* [[ex15]] -- IGV [Yamaguchi] => ex201
 
-### RNA-seq基礎
-* [[ex3]] -- data import and visualization [shige]
-* [[ex4]] -- MA plot [shige]
-* [[ex16]] -- Volcano plot [shige]
+### RNA-seq基礎 3
+* [[ex3]] -- data import and visualization [shige] => 301
+* [[ex4]] -- MA plot [shige] => 302 
+* [[ex16]] -- Volcano plot [shige] => 303
 
-### RNA-seqの解析パイプライン
-* [[ex1]] -- Genome-based RNA-seq pipeline (mapping and counting) [Yamaguchi]
-* [[ex14]] -- Transcript-based RNA-seq pipeline: mapping-free pipeline using Salmon [shige]
-* [[ex5]] -- edgeR: Differential expression analysis (classic) [shige]
-* [[ex12]] -- [advanced] edgeR (linear model) [shige]
-* [[ex9]] -- Trinity de novo assembly [shige]
+### RNA-seqの解析パイプライン 4, 5, 7
+* [[ex1]] -- Genome-based RNA-seq pipeline (mapping and counting) [Yamaguchi] => 501
+* [[ex14]] -- Transcript-based RNA-seq pipeline: mapping-free pipeline using Salmon [shige] =>401
+* [[ex5]] -- edgeR: Differential expression analysis (classic) [shige] => 402
+* [[ex12]] -- [advanced] edgeR (linear model) [shige] => 403
+* [[ex9]] -- Trinity de novo assembly [shige] => 701
 
 ### 多変量解析
-* [[ex6]] -- clustering and PCA [Sato]
+* [[ex6]] -- clustering and PCA [Sato] 601
 
 ### アノテーションやGene Ontology解析
-* [[ex10]] -- Gene set analysis [shige]
-* [[ex11]] -- GO enrichment analysis with ErmineJ [shige]
-* [[ex17]] -- Annotate Trinity assembly using BLAST [shige][new]
+* [[ex10]] -- Gene set analysis [shige] 801 ? 内山さん新問題？
+* [[ex11]] -- GO enrichment analysis with ErmineJ [shige] => 廃止？参考資料として残す？
+* [[ex17]] -- Annotate Trinity assembly using BLAST [shige] => 802?内山さん新問題？
 
 Notes: ex2 (old transcript-based pipeline/bowtie2-express) was deleted.
 
