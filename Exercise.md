@@ -1,7 +1,7 @@
 ## 演習問題
 
 ### NGS一般 1, 2
-* [[ex8]] -- NGS基礎復習問題集 [Uchiyama] => ex101
+* [[ex8]] -- NGS基礎復習問題集 [Neshide] => ex101
 * [[ex15]] -- IGV [Yamaguchi] => ex201
 
 ### RNA-seq基礎 3
