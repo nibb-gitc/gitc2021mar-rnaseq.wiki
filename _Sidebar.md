@@ -14,6 +14,5 @@
   * [[聴講生の方|]]
 
 ## 参考
-* [[UNIXコマンド早見表|commands]]
 * [[GITC NGS解析入門 Wiki|https://github.com/nibb-unix/gitc202011-unix/wiki]]
 #### [[Wikiトップ|https://github.com/nibb-gitc/gitc2021mar-rnaseq/wiki]]
