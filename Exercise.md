@@ -2,7 +2,7 @@
 
 ### NGS一般 1, 2
 * [[ex101]] -- NGS基礎復習問題集 [Nishide] => ex101
-* [[ex15]] -- IGV [Yamaguchi] => ex201
+* [[ex201]] -- IGV [Yamaguchi] => ex201
 
 ### RNA-seq基礎 3
 * [[ex3]] -- data import and visualization [shige] => 301
@@ -10,7 +10,7 @@
 * [[ex16]] -- Volcano plot [shige] => 303
 
 ### RNA-seqの解析パイプライン 4, 5, 7
-* [[ex1]] -- Genome-based RNA-seq pipeline (mapping and counting) [Yamaguchi] => 501
+* [[ex501]] -- Genome-based RNA-seq pipeline (mapping and counting) [Yamaguchi] => 501
 * [[ex14]] -- Transcript-based RNA-seq pipeline: mapping-free pipeline using Salmon [shige] =>401
 * [[ex5]] -- edgeR: Differential expression analysis (classic) [shige] => 402
 * [[ex12]] -- [advanced] edgeR (linear model) [shige] => 403
