@@ -5,9 +5,9 @@
 * [[ex201]] -- IGV [Yamaguchi] => ex201
 
 ### RNA-seq基礎 3
-* [[ex3]] -- data import and visualization [shige] => 301
-* [[ex4]] -- MA plot [shige] => 302 
-* [[ex16]] -- Volcano plot [shige] => 303
+* [[ex301]] -- data import and visualization [shige] ex3 => 301
+* [[ex302]] -- MA plot [shige] ex4 => 302 
+* [[ex303]] -- Volcano plot [shige] ex16 => 303
 
 ### RNA-seqの解析パイプライン 4, 5, 7
 * [[ex501]] -- Genome-based RNA-seq pipeline (mapping and counting) [Yamaguchi] => 501
