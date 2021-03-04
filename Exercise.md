@@ -17,7 +17,7 @@
 * [[ex9]] -- Trinity de novo assembly [shige] => 701
 
 ### 多変量解析
-* [[ex6]] -- clustering and PCA [Sato] 601
+* [[ex601]] -- Clustering and PCA [Sato] ex6 => 601
 
 ### アノテーションやGene Ontology解析
 * [[ex10]] -- Gene set analysis [shige] 801 ? 内山さん新問題？
