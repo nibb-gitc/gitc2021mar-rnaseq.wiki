@@ -10,11 +10,12 @@
 * [[ex303]] -- Volcano plot [shige] ex16 => 303
 
 ### RNA-seqの解析パイプライン 4, 5, 7
+* [[ex401]] -- Transcript-based RNA-seq pipeline: mapping-free pipeline using Salmon [shige] ex14=>401
+* [[ex402]] -- edgeR: Differential expression analysis (classic) [shige] ex5 => 402
+* [[ex403]] -- [advanced] edgeR (linear model) [shige] ex12 => 403
 * [[ex501]] -- Genome-based RNA-seq pipeline (mapping and counting) [Yamaguchi] => 501
-* [[ex14]] -- Transcript-based RNA-seq pipeline: mapping-free pipeline using Salmon [shige] =>401
-* [[ex5]] -- edgeR: Differential expression analysis (classic) [shige] => 402
-* [[ex12]] -- [advanced] edgeR (linear model) [shige] => 403
-* [[ex9]] -- Trinity de novo assembly [shige] => 701
+* [[ex701]] -- Trinity de novo assembly [shige] ex9 => 701
+
 
 ### 多変量解析
 * [[ex601]] -- Clustering and PCA [Sato] ex6 => 601
