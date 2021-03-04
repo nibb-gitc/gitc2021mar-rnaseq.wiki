@@ -15,6 +15,7 @@
 * [[ex403]] -- [advanced] edgeR (linear model) [shige] ex12 => 403
 * [[ex501]] -- Genome-based RNA-seq pipeline (mapping and counting) [Yamaguchi] => 501
 * [[ex701]] -- Trinity de novo assembly [shige] ex9 => 701
+* [[ex702]] -- BUSCO [shige] New
 
 
 ### 多変量解析
