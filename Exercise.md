@@ -33,3 +33,4 @@ Notes: ex2 (old transcript-based pipeline/bowtie2-express) was deleted.
 * [[case1]] -- transcript-based RNA-seq, pair-wise comparison. (salmon/edgeR ) [shige]
 * [[case2]] -- genome-based RNA-seq analysis (HISAT2/StringTie/edgeR workflow) [Yamaguchi]
 * [[case3]] -- transcript-based RNA-seq, multivariate analysis of three samples including clustering (salmon/edgeR ) [shige]
+* [[case4]] -- Annotate Trinity assembly using BLAST [shige] ex17 => case 4
