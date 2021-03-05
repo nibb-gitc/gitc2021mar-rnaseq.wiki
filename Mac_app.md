@@ -1,3 +1,5 @@
+ただいま準備中です。
+
 ### Macに解析用ソフトウェアをインストール
 
 1. [Mac UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/documents/terminal.pdf) に従って、Command Line Tools と Homebrew をインストール
