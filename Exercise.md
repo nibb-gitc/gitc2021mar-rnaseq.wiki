@@ -24,9 +24,11 @@
 ### アノテーションやGene Ontology解析
 * [[ex10]] -- Gene set analysis [shige] 801 ? 内山さん新問題？
 * [[ex11]] -- GO enrichment analysis with ErmineJ [shige] => 廃止？参考資料として残す？
-* [[ex17]] -- Annotate Trinity assembly using BLAST [shige] => 802?内山さん新問題？
 
-Notes: ex2 (old transcript-based pipeline/bowtie2-express) was deleted.
+
+Notes: 
+* ex2 (old transcript-based pipeline/bowtie2-express) was deleted.
+* [[ex17]] -- Annotate Trinity assembly using BLAST [shige] => [[case4]]に衣替えしました。
 
 ## 実戦演習
 
