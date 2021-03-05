@@ -24,7 +24,6 @@
 
 カラー版 PDF
 
-* [RNA-seq 入門 概論 (Overview)]()
 * [NGS 基本フォーマットとツール 復習と補足 (NGS format and tools)](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/textbook/1_NGS_advanced_2021.pdf)
 * [NGS 基本ツール：IGV (NGS basic tools: IGV)](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/textbook/2_NGS%E5%9F%BA%E6%9C%AC%E3%83%84%E3%83%BC%E3%83%ABIGV.pdf)
 * [RNA-seq の解析パイプライン：基礎 (RNA-seq analysis pipeline: Basics)](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/textbook/3_GITC2103-RNAseqPLbasic_HO.pdf)
