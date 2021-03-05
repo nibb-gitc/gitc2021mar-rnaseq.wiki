@@ -37,6 +37,13 @@ git clone https://github.com/gpertea/gffread
 cd gffread
 make release
 ```
+7. [TransDecoder](https://github.com/TransDecoder/TransDecoder/wiki) を ```git```コマンドでダウンロードしておく
+* ダウンロードしたディレクトリ内の```TransDecoder.LongOrfs``` と ```TransDecoder.Predict``` がそのままソフトウェアです。
+```
+git clone https://github.com/TransDecoder/TransDecoder
+(cd TransDecoder)
+```
+
 
 
 6. miniconda を利用して [BUSCO](https://busco.ezlab.org/) をインストール　**600MBの空き容量が必要です**
