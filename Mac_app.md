@@ -29,15 +29,17 @@ brew install blast
 brew install Trinity
 ```
 
-5. Homebrew を用いて python3系をインストール
+5. python3 と pip3 がインストールされているか確認、Python 3.8.1、pip 20.0.2... 等と出ればOK
+
+```
+python3 -V
+pip3 -V
+```
+
+6. もしなかったら、Homebrew を用いて python3系をインストール、再度バージョンを確認
 
 ```
 brew install python3
-```
-
-6. python3 と pip3 がインストールされたか確認、Python 3.8.1、pip 20.0.2... 等と出ればOK
-
-```
 python3 -V
 pip3 -V
 ```
