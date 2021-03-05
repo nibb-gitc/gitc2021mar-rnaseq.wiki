@@ -43,9 +43,9 @@ conda config --set auto_activate_base false
 conda activate base
 ```
 
-6. conda環境が起動した状態（プロンプト前に (base) と出ている状態）でBUSCOをインストールします。
+6. conda環境が起動した状態（プロンプト前に (base) と出ている状態）でBUSCOをインストールします。（最新は5ですが、Macに入る最新は4.1.4）この作業には時間がかかります
 ```
-conda install -c bioconda -c conda-forge busco=5.0.0
+conda install -c bioconda -c conda-forge busco=4.1.4
 ```
 
 ### 以下の eggnog-mapper をデータベース込みでインストールするには、50GBの空き容量が必要です。
