@@ -28,7 +28,10 @@ brew install diamond
 brew install wget
 ```
 
-5. miniconda を利用してBUSCOをインストール
+#### 聴講生の方へ：
+#### 以下のソフトのインストールはオプションとします（容量が大きかったり、環境依存が厳しかったりします）。
+
+5. miniconda を利用してBUSCOをインストール（**600MBの空き容量が必要です**）
 * Minicondaは、Pythonの環境構築パッケージである Anacondaの縮小版です。必要最低限の物がパッケージされています
 * [Anaconda](https://ja.wikipedia.org/wiki/Anaconda_(Python%E3%83%87%E3%82%A3%E3%82%B9%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3))　(Wikipedia) 
 * [Miniconda](https://docs.conda.io/en/latest/miniconda.html)（本家）
