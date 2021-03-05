@@ -23,6 +23,10 @@ brew install seqkit
 brew install cutadapt
 brew install sratoolkit
 brew install samtools
+brew install salmon
+brew install hisat2
+brew install gffcompare
+brew install Trinity
 ```
 
 5. Homebrew を用いて python3系をインストール
@@ -43,9 +47,9 @@ pip3 -V
 pip3 install numpy
 ```
 
-8. pip3 でHTSeqをインストール
+8. pip3 で eggnog-mapper をインストール（依存関係にある biopython, psutil も自動でインストールされます）
 ```
-pip3 install HTSeq
+pip3 install eggnog-mapper
 ```
 
 #### 参考：
