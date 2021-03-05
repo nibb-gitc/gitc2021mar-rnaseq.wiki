@@ -35,7 +35,7 @@ brew install wget
 
 ```
 brew install miniconda
-conda init ${SHELL}
+conda init `basename ${SHELL}`
 conda config --set auto_activate_base false
 conda activate base
 ```
