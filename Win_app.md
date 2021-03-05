@@ -40,10 +40,7 @@ sudo apt install stringtie
 sudo apt install hisat2
 ```
 
-3. pip3 をインストール
-```
-sudo apt install python3-pip
-```
+
 
 4. [stringtie](https://github.com/gpertea/stringtie) から、```prepDE.py``` および ```prepDE.py3``` をダウンロードしておく
 
@@ -82,39 +79,51 @@ bash Miniconda3-latest-Linux-x86_64.sh
 ~/miniconda3/bin/conda init `basename ${SHELL}`
 ~/miniconda3/bin/conda config --set auto_activate_base false
 
-（ここでUbutu~を再起動）
+（ここでUbutuを再起動）
 
-conda activate base
+~/miniconda3/bin/conda activate base
 ```
 
-
-
-1. パスを通す
-
-DLしたバイナリ形式のファイルや、pip（Pythonパッケージのユーティリティ）でインストールしたファイルは、bashから参照できないのでパスを通します。<br>
-~/.bash_profile を作成・編集し、以下を記載して保存します。
+7. conda環境が起動した状態（プロンプト前に (base) と出ている状態）でBUSCOをインストールします。（最新は5ですが、Macに入る最新は4.1.4）この作業には時間がかかります。
 ```
-PATH=$PATH:~/bin
-PATH=$PATH:~/.local/bin
-export PATH
-```
-その後、.bash_profile の内容を反映させます。
-```
-source ~/.bash_profile
-```
-また、ホームディレクトリに bin ディレクトリを作成しておきましょう。
-```
-mkdir ~/bin
+~/miniconda3/bin/conda install -c bioconda -c conda-forge busco=4.1.4
 ```
 
-3. バイナリで実行できるファイルの準備
+8. インストールが終了したら、conda を終了しておきます。BUSCOを利用する時に再度起動します。
+```
+~/miniconda3/bin/conda deactivate base　（終了）
+~/miniconda3/bin/conda activate base　（起動）
+busco
+```
 
-以下のソフトウェアをダウンロードします。
+### 聴講生の方へ：
+* 以降のソフトのインストールはオプションとします
 
-bowtie2	http://bowtie-bio.sourceforge.net/bowtie2/index.shtml<br>
-seqkit	https://bioinf.shenwei.me/seqkit/download/<br>
-sratoolkit  https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software
+9. eggnog-mapper のインストール　**50GBの空き容量が必要です。**
+* pip3 をインストール
+```
+sudo apt install python3-pip
+```
 
-OSを選択する場合、「Ubuntu/Debian」または「Linux」を選んでください。これらのソフトウェアはWSL上で動作するので、Windows版を選択しても動作しません。<br>
-DLしたファイルは、展開したあと、実行形式のファイルを ~/bin に置きます。
-ls
+11. pip3 で eggnog-mapper をインストール（依存関係にある numpy, biopython, psutil も自動でインストールされます）
+```
+pip3 install eggnog-mapper
+```
+
+12. eggnog-mapper のデータを保存するディレクトリとして、```${HOME}/eggnog-mapper-data``` を作成し、環境変数 EGGNOG_DATA_DIR を設定
+```
+mkdir ${HOME}/eggnog-mapper-data
+export EGGNOG_DATA_DIR="${HOME}/eggnog-mapper-data"
+```
+
+13. 以下のページから download_eggnog_data.py を保存して実行
+
+* https://raw.githubusercontent.com/eggnogdb/eggnog-mapper/master/download_eggnog_data.py
+
+```
+/usr/local/bin/python3 download_eggnog_data.py
+```
+
+14. InterProScan　**25GBの空き容量が必要です**
+* インストール方法をここでは解説しません。
+* [Installation requirements](https://interproscan-docs.readthedocs.io/en/latest/InstallationRequirements.html) を見て余裕があればインストールしてみてください。
