@@ -66,7 +66,7 @@ conda config --set auto_activate_base false
 conda activate base
 ```
 
-9. conda環境が起動した状態（プロンプト前に (base) と出ている状態）でBUSCOをインストールします。（最新は5ですが、Macに入る最新は4.1.4）この作業には時間がかかります。
+9. conda環境が起動した状態（プロンプト前に (base) と出ている状態）でBUSCOをインストールします。（最新は5ですが、Macに入る最新は4.1.4）この作業には時間がかかります（30分〜）。
 ```
 conda install -c bioconda -c conda-forge busco=4.1.4
 ```
