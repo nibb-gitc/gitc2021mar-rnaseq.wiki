@@ -75,14 +75,14 @@ cpan[2]> q
 ```
 
 8. [TransDecoder](https://github.com/TransDecoder/TransDecoder/wiki) を ```git```コマンドでダウンロードしておく
-* ダウンロードしたディレクトリ内の```TransDecoder.LongOrfs``` と ```TransDecoder.Predict``` がそのままソフトウェアです。
+* ダウンロードしたディレクトリ内の```TransDecoder.LongOrfs``` と ```TransDecoder.Predict``` がそのままソフトウェアとなる
 ```
 git clone https://github.com/TransDecoder/TransDecoder
 (cd TransDecoder)
 ```
 
 9. [seqkit](https://github.com/shenwei356/seqkit/releases/tag/v0.15.0) から seqkit_linux_amd64.tar.gz をダウンロードして解凍する。
-* 下記のコマンドでそのまま「seqkit」ソフトウェアができる
+* 下記のコマンドで```seqkit```ソフトウェアができる
 ```
  tar zxvf seqkit_linux_amd64.tar.gz
 ```
