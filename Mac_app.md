@@ -30,7 +30,7 @@ brew install wget
 
 5. [stringtie](https://github.com/gpertea/stringtie) から、```prepDE.py``` および ```prepDE.py3``` をダウンロードしておく
 
-6. [gffread](https://github.com/gpertea/gffread) をgitおよびmakeコマンドでインストール
+6. [gffread](https://github.com/gpertea/gffread) を ```git``` および ```make``` コマンドでインストール
 ```
 git clone https://github.com/gpertea/gffread
 cd gffread
