@@ -5,7 +5,10 @@
 
     * 参考）https://docs.microsoft.com/ja-jp/windows/wsl/install-win10
 
-以下、使用したディストリビューションは Ubuntu 20.04.2 LTS です。
+* 使用したディストリビューションは Ubuntu 20.04.2 LTS です。
+* ダウンロードするだけのソフトウェアなどについては、ここの例ではパスを通していません。
+    * パスが通っている場所にコピーするか、```~/bin``` ディレクトリを作ってコピーした上に ```.bash_profile``` を編集してバスを通す などの操作をしてください。
+    * 常にカレントディレクトリを気にしながら作業しましょう
 
 ***
 
@@ -76,6 +79,12 @@ cpan[2]> q
 ```
 git clone https://github.com/TransDecoder/TransDecoder
 (cd TransDecoder)
+```
+
+8. [seqkit](https://github.com/shenwei356/seqkit/releases/tag/v0.15.0) から seqkit_linux_amd64.tar.gz をダウンロードして解凍する。
+* 下記のコマンドでそのまま「seqkit」ソフトウェアができる
+```
+ tar zxvf seqkit_linux_amd64.tar.gz
 ```
 
 9. miniconda を利用して [BUSCO](https://busco.ezlab.org/) をインストール　**600MBの空き容量が必要です**
