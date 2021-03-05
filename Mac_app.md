@@ -25,7 +25,6 @@ brew install hisat2
 brew install gffcompare
 brew install blast
 brew install diamond
-brew install Trinity
 brew install wget
 ```
 
