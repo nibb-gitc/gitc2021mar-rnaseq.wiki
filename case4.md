@@ -21,17 +21,17 @@ Software
 
 ## Setup
 
-ex17ディレクトリを作成し、その下で作業しよう。
+case4 ディレクトリを作成し、その下で作業しよう。
 
 ```
-$ mkdir ex17
-$ cd ex17
+$ mkdir case4
+$ cd case4
 ```
 
 Trinity アセンブルファイルをカレントディレクトリにコピーしておこう。
 
 ```
-$ cp ~/gitc/data/EX/ex17/Trinity_Daikon.fasta ./
+$ cp ~/gitc/data/EX/case4/Trinity_Daikon.fasta ./
 ```
 
 less などで、Trinity_Daikon.fasta の中身を確認しよう。エントリー数を確認しておくとさらに良いだろう。
