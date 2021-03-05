@@ -61,18 +61,24 @@ make release
 sudo perl -MCPAN -e shell
 　（問いかけにはすべてyesをタイプしてEnterキーを押す）
 ```
-* 以下はCPANを起動した状態、 ```cpan[1]>``` というプロンプトが出ている状態で実行すること。出ていない場合は、```sudo perl -MCPAN -e shell``` と実行してCPANを起動する
-```install URI::Escape
+7. 以下はCPANを起動した状態、 ```cpan[1]>``` というプロンプトが出ている状態で実行すること。出ていない場合は、```sudo perl -MCPAN -e shell``` と実行してCPANを起動する
+* TransDecoder に必要な ```Escape.pm``` パッケージをインストール
+```
+cpan[1]> install URI::Escape
+```
+* CPAN を終了
+```
+cpan[2]> q
 ```
 
-[TransDecoder](https://github.com/TransDecoder/TransDecoder/wiki) を ```git```コマンドでダウンロードしておく
+8. [TransDecoder](https://github.com/TransDecoder/TransDecoder/wiki) を ```git```コマンドでダウンロードしておく
 * ダウンロードしたディレクトリ内の```TransDecoder.LongOrfs``` と ```TransDecoder.Predict``` がそのままソフトウェアです。
 ```
 git clone https://github.com/TransDecoder/TransDecoder
 (cd TransDecoder)
 ```
 
-7. miniconda を利用して [BUSCO](https://busco.ezlab.org/) をインストール　**600MBの空き容量が必要です**
+9. miniconda を利用して [BUSCO](https://busco.ezlab.org/) をインストール　**600MBの空き容量が必要です**
     * Minicondaは、Pythonの環境構築パッケージである Anacondaの縮小版です。必要最低限の物がパッケージされています
     * [Anaconda](https://ja.wikipedia.org/wiki/Anaconda_(Python%E3%83%87%E3%82%A3%E3%82%B9%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3))　(Wikipedia) 
     * [Miniconda](https://docs.conda.io/en/latest/miniconda.html)（本家）
@@ -95,12 +101,12 @@ bash Miniconda3-latest-Linux-x86_64.sh
 ~/miniconda3/bin/conda activate base
 ```
 
-8. conda環境が起動した状態（プロンプト前に (base) と出ている状態）でBUSCOをインストールします。（最新は5ですが、Macに入る最新は4.1.4）この作業には時間がかかります。
+10. conda環境が起動した状態（プロンプト前に (base) と出ている状態）でBUSCOをインストールします。この作業には時間がかかります（30分〜）。
 ```
 ~/miniconda3/bin/conda install -c bioconda -c conda-forge busco=4.1.4
 ```
 
-8. インストールが終了したら、conda を終了しておきます。BUSCOを利用する時に再度起動します。
+11. インストールが終了したら、conda を終了しておきます。BUSCOを利用する時に再度起動します。
 ```
 ~/miniconda3/bin/conda deactivate base　（終了）
 ~/miniconda3/bin/conda activate base　（起動）
