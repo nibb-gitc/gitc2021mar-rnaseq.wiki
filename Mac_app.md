@@ -31,12 +31,13 @@ brew install wget
 5. [stringtie](https://github.com/gpertea/stringtie) から、```prepDE.py``` および ```prepDE.py3``` をダウンロードしておく
 
 6. [gffread](https://github.com/gpertea/gffread) を ```git``` および ```make``` コマンドでインストール
+* 同じ gffread ディレクトリ内にインストールされます
 ```
 git clone https://github.com/gpertea/gffread
 cd gffread
 make release
 ```
-* 同じ gffread ディレクトリ内にインストールされます
+
 
 6. miniconda を利用して [BUSCO](https://busco.ezlab.org/) をインストール　**600MBの空き容量が必要です**
     * Minicondaは、Pythonの環境構築パッケージである Anacondaの縮小版です。必要最低限の物がパッケージされています
