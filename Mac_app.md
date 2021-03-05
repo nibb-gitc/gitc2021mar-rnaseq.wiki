@@ -28,10 +28,12 @@ brew install diamond
 brew install wget
 ```
 
+5. [stringtie](https://github.com/gpertea/stringtie) から、```prepDE.py``` および ```prepDE.py3``` をダウンロードしておく
+
 ### 聴講生の方へ：
 * 以下のソフトのインストールはオプションとします
 
-5. miniconda を利用して [BUSCO](https://busco.ezlab.org/) をインストール　**600MBの空き容量が必要です**
+6. miniconda を利用して [BUSCO](https://busco.ezlab.org/) をインストール　**600MBの空き容量が必要です**
     * Minicondaは、Pythonの環境構築パッケージである Anacondaの縮小版です。必要最低限の物がパッケージされています
     * [Anaconda](https://ja.wikipedia.org/wiki/Anaconda_(Python%E3%83%87%E3%82%A3%E3%82%B9%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3))　(Wikipedia) 
     * [Miniconda](https://docs.conda.io/en/latest/miniconda.html)（本家）
@@ -46,19 +48,19 @@ conda config --set auto_activate_base false
 conda activate base
 ```
 
-6. conda環境が起動した状態（プロンプト前に (base) と出ている状態）でBUSCOをインストールします。（最新は5ですが、Macに入る最新は4.1.4）この作業には時間がかかります。
+7. conda環境が起動した状態（プロンプト前に (base) と出ている状態）でBUSCOをインストールします。（最新は5ですが、Macに入る最新は4.1.4）この作業には時間がかかります。
 ```
 conda install -c bioconda -c conda-forge busco=4.1.4
 ```
 
-7. インストールが終了したら、conda を終了しておきます。BUSCOを利用する時に再度起動します。
+8. インストールが終了したら、conda を終了しておきます。BUSCOを利用する時に再度起動します。
 ```
 conda deactivate base　（終了）
 conda activate base　（起動）
 busco
 ```
 
-8. eggnog-mapper のインストール　**50GBの空き容量が必要です。**
+9. eggnog-mapper のインストール　**50GBの空き容量が必要です。**
 * brew で python3 と pip3 がインストールされているか確認、Python 3.9.2、pip 21.0.2... 等と出ればOK（ここでは ```/usr/local/bin``` のパスが重要、Macにプリインストールされている python3 ではなく brew によって入ったものを使う）
 
 ```
@@ -66,7 +68,7 @@ busco
 /usr/local/bin/pip3 -V
 ```
 
-9. もしなかったら、Homebrew を用いて python3系をインストール、再度バージョンを確認
+10. もしなかったら、Homebrew を用いて python3系をインストール、再度バージョンを確認
 
 ```
 brew install python3
@@ -74,18 +76,18 @@ brew install python3
 /usr/local/bin/pip3 -V
 ```
 
-10. brew の pip3 で eggnog-mapper をインストール（依存関係にある numpy, biopython, psutil も自動でインストールされます）
+11. brew の pip3 で eggnog-mapper をインストール（依存関係にある numpy, biopython, psutil も自動でインストールされます）
 ```
 /usr/local/bin/pip3 install eggnog-mapper
 ```
 
-11. eggnog-mapper のデータを保存するディレクトリとして、```${HOME}/eggnog-mapper-data``` を作成し、環境変数 EGGNOG_DATA_DIRを設定
+12. eggnog-mapper のデータを保存するディレクトリとして、```${HOME}/eggnog-mapper-data``` を作成し、環境変数 EGGNOG_DATA_DIRを設定
 ```
 mkdir ${HOME}/eggnog-mapper-data
 export EGGNOG_DATA_DIR="${HOME}/eggnog-mapper-data"
 ```
 
-12. 以下のページから download_eggnog_data.py を保存して実行
+13. 以下のページから download_eggnog_data.py を保存して実行
 
 https://raw.githubusercontent.com/eggnogdb/eggnog-mapper/master/download_eggnog_data.py
 
@@ -93,7 +95,7 @@ https://raw.githubusercontent.com/eggnogdb/eggnog-mapper/master/download_eggnog_
 /usr/local/bin/python3 download_eggnog_data.py
 ```
 
-13. InterProScan　**25GBの空き容量が必要です**
+14. InterProScan　**25GBの空き容量が必要です**
 * インストール方法をここでは解説しません。
 * [Installation requirements](https://interproscan-docs.readthedocs.io/en/latest/InstallationRequirements.html) を見て余裕があればインストールしてみてください。
 
