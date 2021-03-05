@@ -4,6 +4,9 @@
     * 常にカレントディレクトリを気にしながら作業しましょう
 
 
+***
+
+
 1. [Mac UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/documents/terminal.pdf) に従って、Command Line Tools と Homebrew をインストール
 
 2. Homebrew の formula を最新のものに更新
