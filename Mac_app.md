@@ -26,30 +26,26 @@ brew install salmon
 brew install hisat2
 brew install gffcompare
 brew install blast
+brew install diamond
 brew install Trinity
 ```
 
-5. python3 と pip3 がインストールされているか確認、Python 3.8.1、pip 20.0.2... 等と出ればOK
+5. brew で python3 と pip3 がインストールされているか確認、Python 3.9.2、pip 21.0.2... 等と出ればOK（ここでは ```/usr/local/bin``` のパスが重要、Macにプリインストールされている python3 ではなく brew によって入ったものを使う）
 
 ```
-python3 -V
-pip3 -V
+/usr/local/bin/python3 -V
+/usr/local/bin/pip3 -V
 ```
 
 6. もしなかったら、Homebrew を用いて python3系をインストール、再度バージョンを確認
 
 ```
 brew install python3
-python3 -V
-pip3 -V
+/usr/local/bin/python3 -V
+/usr/local/bin/pip3 -V
 ```
 
-7. pip3 で pythonの数値計算用ライブラリ numpy をインストール
-```
-pip3 install numpy
-```
-
-8. pip3 で eggnog-mapper をインストール（依存関係にある biopython, psutil も自動でインストールされます）
+7. brew の pip3 で eggnog-mapper をインストール（依存関係にある numpy, biopython, psutil も自動でインストールされます）
 ```
 pip3 install eggnog-mapper
 ```
