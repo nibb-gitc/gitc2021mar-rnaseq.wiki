@@ -37,6 +37,7 @@ brew install wget
 brew install miniconda
 conda init `basename ${SHELL}`
 conda config --set auto_activate_base false
+（ここでターミナルを再起動）
 conda activate base
 ```
 
