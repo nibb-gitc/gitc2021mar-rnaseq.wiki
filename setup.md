@@ -32,7 +32,7 @@
       * org.Mm.eg.db
       * org.Sc.sgd.db
       * AnnotationHub
-      * ClusterProfiler
+      * ClusterProfiler<br>
       が必要です。関連するパッケージも含めてインストールしてください。
   * 表計算ソフトウェア（必須ではありません）
     * データの閲覧にのみ使用します。
