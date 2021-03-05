@@ -1,5 +1,3 @@
-ただいま準備中です。
-
 ### Macに解析用ソフトウェアをインストール
 
 1. [Mac UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/documents/terminal.pdf) に従って、Command Line Tools と Homebrew をインストール
@@ -47,7 +45,7 @@ brew install python3
 
 7. brew の pip3 で eggnog-mapper をインストール（依存関係にある numpy, biopython, psutil も自動でインストールされます）
 ```
-pip3 install eggnog-mapper
+/usr/local/bin/pip3 install eggnog-mapper
 ```
 
 #### 参考：
