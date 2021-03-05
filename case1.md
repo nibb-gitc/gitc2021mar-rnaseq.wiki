@@ -58,7 +58,7 @@ data/
 transcript-base RNA-seq パイプラインで、referenceに何を使うかはとても重要です。ここでは、JGIのPhytozome (https://phytozome.jgi.doe.gov/pz/portal.html) が整理した、Athaliana_167_TAIR10.transcript_primaryTranscriptOnly.fa.gz をリファレンスとして使うことにします。１遺伝子につき代表的なスプライシングバリアントが１つ選ばれているので、得られた結果の解釈やその後の解析がgene単位でやりやすいためです。
 
 ```sh
-$ cp ~/data/EX/case1/Athaliana_167_TAIR10.transcript_primaryTranscriptOnly.fa.gz ./
+$ cp ~/gitc/data/EX/case1/Athaliana_167_TAIR10.transcript_primaryTranscriptOnly.fa.gz ./
 $ gunzip Athaliana_167_TAIR10.transcript_primaryTranscriptOnly.fa.gz
 ```
 解凍したreference transcript のファイルには幾つtranscriptが含まれているか確認しておきましょう。
@@ -76,12 +76,12 @@ Athaliana_....fa  FASTA   DNA     27,416  40,622,613       21  1,481.7   16,347
 ```
 ## Prepare Illumina read files
 
-Six Illumina read files are saved in ~/data/EX/case1/IlluminaReads
+Six Illumina read files are saved in ~/gitc/data/EX/case1/IlluminaReads
 
 まずはlsコマンドでファイルサイズなどを確認
 
 ```sh
-$ ls -lh  ~/data/EX/case1/IlluminaReads/
+$ ls -lh  ~/gitc/data/EX/case1/IlluminaReads/
 total 486M
 -rw-r--r-- 1 shige analyins 77M Mar  1  2018 D1_R1.fastq
 -rw-r--r-- 1 shige analyins 68M Mar  1  2018 D2_R1.fastq
@@ -94,7 +94,7 @@ total 486M
 それぞれのファイルが何本のリードを含んでいるかを確認しておく。
 
 ```bash
-$ seqkit stats ~/data/EX/case1/IlluminaReads/*fastq
+$ seqkit stats ~/gitc/data/EX/case1/IlluminaReads/*fastq
 # => output
 file                            format  type  num_seqs     sum_len  min_len  avg_len  max_len
 data/EX/case1/IlluminaReads/D1_R1.fastq  FASTQ   DNA    382,799  29,047,372       51     75.9       76
@@ -144,7 +144,7 @@ $ salmon quant -i At.reference_transcripts.salmon.idx -l A -o salmon_out_L3 -p 2
 
 ## Prepare count matrix
 
-このあとの解析がしやすいように、サンプルごとに別々のファイルに記録されているsalmonのカウントデータを、ひとつのファイルにまとめる。edgeRは、TPMでなくカウントデータを入力としなければいけない。それぞれの、quant.sf　ファイルの、NumReads カラムを抜き出す。この作業にはやや煩雑なテキストデータ処理を要するので、筆者が用意したRubyスクリプトmerge_salmon_quant.rb`を使って欲しい。スクリプトは、~/data/EX/case1/ にある。
+このあとの解析がしやすいように、サンプルごとに別々のファイルに記録されているsalmonのカウントデータを、ひとつのファイルにまとめる。edgeRは、TPMでなくカウントデータを入力としなければいけない。それぞれの、quant.sf　ファイルの、NumReads カラムを抜き出す。この作業にはやや煩雑なテキストデータ処理を要するので、筆者が用意したRubyスクリプトmerge_salmon_quant.rb`を使って欲しい。スクリプトは、~/gitc/data/EX/case1/ にある。
 
 ```
 (使い方)
