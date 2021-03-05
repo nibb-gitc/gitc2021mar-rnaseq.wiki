@@ -1,4 +1,8 @@
 ### Macに解析用ソフトウェアをインストール
+* ダウンロードするだけのソフトウェアなどについては、ここの例ではパスを通していません。
+    * パスが通っている場所にコピーするか、~/bin ディレクトリを作ってコピーした上に ```.bash_profile``` を編集してバスを通す などの操作をしてください。
+    * 常にカレントディレクトリを気にしながら作業しましょう
+
 
 1. [Mac UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/documents/terminal.pdf) に従って、Command Line Tools と Homebrew をインストール
 
