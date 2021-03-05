@@ -26,6 +26,7 @@ brew install gffcompare
 brew install blast
 brew install diamond
 brew install Trinity
+brew install wget
 ```
 
 5. brew で python3 と pip3 がインストールされているか確認、Python 3.9.2、pip 21.0.2... 等と出ればOK（ここでは ```/usr/local/bin``` のパスが重要、Macにプリインストールされている python3 ではなく brew によって入ったものを使う）
@@ -47,6 +48,22 @@ brew install python3
 ```
 /usr/local/bin/pip3 install eggnog-mapper
 ```
+
+8. eggnog-mapper のデータを保存するディレクトリとして、```${HOME}/eggnog-mapper-data``` を作成し、環境変数 EGGNOG_DATA_DIRを設定
+```
+mkdir ${HOME}/eggnog-mapper-data
+export EGGNOG_DATA_DIR="${HOME}/eggnog-mapper-data"
+```
+
+9. 以下のページから download_eggnog_data.py を保存して実行
+
+https://raw.githubusercontent.com/eggnogdb/eggnog-mapper/master/download_eggnog_data.py
+
+```
+/usr/local/bin/python3 download_eggnog_data.py
+```
+
+
 
 #### 参考：
 * [Homebrew(パッケージ管理システム）(wikipedia)](https://ja.wikipedia.org/wiki/Homebrew_(%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0))
