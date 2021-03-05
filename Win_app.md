@@ -1,12 +1,11 @@
 ### windows WSLでの環境構築
 
-GITC準備編で使用する各ソフトウェアを、Windows10 で使用するための設定方法です。<br>
-なお、事前に Windows Subsystem for Linux （WSL）がインストールされていることが前提です。<br>
-WSL/WSL2 のいずれでも構いません。
+* GITC準備編で使用する各ソフトウェアを、Windows10 で使用するための設定方法です。<br>
+* なお、事前に Windows Subsystem for Linux （WSL）がインストールされていることが前提です。WSL/WSL2 のいずれでも構いません。
 
-参考）https://docs.microsoft.com/ja-jp/windows/wsl/install-win10
+    * 参考）https://docs.microsoft.com/ja-jp/windows/wsl/install-win10
 
-以下、使用したディストリビューションは Ubuntu 18.04 LTS です。
+以下、使用したディストリビューションは Ubuntu 20.04.2 LTS です。
 
 ***
 
@@ -40,11 +39,9 @@ sudo apt install stringtie
 sudo apt install hisat2
 ```
 
+3. [stringtie](https://github.com/gpertea/stringtie) から、```prepDE.py``` および ```prepDE.py3``` をダウンロードしておく
 
-
-4. [stringtie](https://github.com/gpertea/stringtie) から、```prepDE.py``` および ```prepDE.py3``` をダウンロードしておく
-
-5. [gffread](https://github.com/gpertea/gffread) を ```git``` および ```make``` コマンドでインストール
+4. [gffread](https://github.com/gpertea/gffread) を ```git``` および ```make``` コマンドでインストール
 * 同じ gffread ディレクトリ内にインストールされます
 ```
 git clone https://github.com/gpertea/gffread
@@ -52,13 +49,27 @@ cd gffread
 make release
 ```
 
-
-6. [gffcompare](https://github.com/gpertea/gffcompare) を ```git``` および ```make``` コマンドでインストール
+5. [gffcompare](https://github.com/gpertea/gffcompare) を ```git``` および ```make``` コマンドでインストール
 * 同じ gffcompare ディレクトリ内にインストールされます
 ```
 git clone https://github.com/gpertea/gffcompare
 cd gffcompare
 make release
+```
+6. Perlのパッケージ管理ソフト：[CPAN](https://www.cpan.org/) のインストール
+```
+sudo perl -MCPAN -e shell
+　（問いかけにはすべてyesをタイプしてEnterキーを押す）
+```
+* 以下はCPANを起動した状態、 ```cpan[1]>``` というプロンプトが出ている状態で実行すること。出ていない場合は、```sudo perl -MCPAN -e shell``` と実行してCPANを起動する
+```install URI::Escape
+```
+
+[TransDecoder](https://github.com/TransDecoder/TransDecoder/wiki) を ```git```コマンドでダウンロードしておく
+* ダウンロードしたディレクトリ内の```TransDecoder.LongOrfs``` と ```TransDecoder.Predict``` がそのままソフトウェアです。
+```
+git clone https://github.com/TransDecoder/TransDecoder
+(cd TransDecoder)
 ```
 
 7. miniconda を利用して [BUSCO](https://busco.ezlab.org/) をインストール　**600MBの空き容量が必要です**
@@ -84,7 +95,7 @@ bash Miniconda3-latest-Linux-x86_64.sh
 ~/miniconda3/bin/conda activate base
 ```
 
-7. conda環境が起動した状態（プロンプト前に (base) と出ている状態）でBUSCOをインストールします。（最新は5ですが、Macに入る最新は4.1.4）この作業には時間がかかります。
+8. conda環境が起動した状態（プロンプト前に (base) と出ている状態）でBUSCOをインストールします。（最新は5ですが、Macに入る最新は4.1.4）この作業には時間がかかります。
 ```
 ~/miniconda3/bin/conda install -c bioconda -c conda-forge busco=4.1.4
 ```
