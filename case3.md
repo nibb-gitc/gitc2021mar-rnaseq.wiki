@@ -146,7 +146,7 @@ tarsncrtip-base RNA-seq パイプラインで、referenceに何を使うかは�
 (https://phytozome.jgi.doe.gov/pz/portal.html) が整理した、Athaliana_167_TAIR10.transcript_primaryTranscriptOnly.fa.gz をリファレンスとして使うことにします。１遺伝子につき代表的なスプライシングバリアントが１つ選ばれているので、得られた結果の解釈やその後の解析がgene単位でやりやすいためです。
 
 ```
-cp ~/data/EX/case3/JGI/Athaliana_167_TAIR10.transcript_primaryTranscriptOnly.fa.gz ./
+cp ~/gitc/data/EX/case3/JGI/Athaliana_167_TAIR10.transcript_primaryTranscriptOnly.fa.gz ./
 gunzip Athaliana_167_TAIR10.transcript_primaryTranscriptOnly.fa.gz
 ```
 
@@ -207,7 +207,7 @@ salmon_out_DRR168794
 ## Expression analysis using edgeR
 ### Prepare count matrix
 
-このあとの解析がしやすいように、サンプルごとに別々のファイルに記録されているsalmonのカウントデータを、ひとつのファイルにまとめる。edgeRは、TPMでなくカウントデータを入力としなければいけない。それぞれの、quant.sf　ファイルの、NumReads カラムを抜き出す。この作業にはやや煩雑なテキストデータ処理を要するので、筆者が用意したRubyスクリプト([[case1]]でも利用)、merge_salmon_quant.rbを使って欲しい。スクリプトは、~/data/EX/case1/ にある。
+このあとの解析がしやすいように、サンプルごとに別々のファイルに記録されているsalmonのカウントデータを、ひとつのファイルにまとめる。edgeRは、TPMでなくカウントデータを入力としなければいけない。それぞれの、quant.sf　ファイルの、NumReads カラムを抜き出す。この作業にはやや煩雑なテキストデータ処理を要するので、筆者が用意したRubyスクリプト([[case1]]でも利用)、merge_salmon_quant.rbを使って欲しい。スクリプトは、~/gitc/data/EX/case1/ にある。
 
 ```
 (使い方)
