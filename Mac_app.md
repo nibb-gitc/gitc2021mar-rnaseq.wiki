@@ -25,6 +25,7 @@ brew install samtools
 brew install salmon
 brew install hisat2
 brew install gffcompare
+brew install blast
 brew install Trinity
 ```
 
