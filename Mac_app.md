@@ -29,6 +29,20 @@ brew install Trinity
 brew install wget
 ```
 
+5. miniconda を利用してBUSCOをインストール
+* Minicondaは、Pythonの環境構築パッケージである Anacondaの縮小版です。必要最低限の物がパッケージされています
+* [Anaconda](https://ja.wikipedia.org/wiki/Anaconda_(Python%E3%83%87%E3%82%A3%E3%82%B9%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3))　(Wikipedia) 
+* [Miniconda](https://docs.conda.io/en/latest/miniconda.html)（本家）
+
+```
+brew install miniconda
+conda init ${SHELL}
+conda config --set auto_activate_base false
+```
+
+
+### 以下の eggnog-mapper をデータベース込みでインストールするには、50GBの空き容量が必要です。
+
 5. brew で python3 と pip3 がインストールされているか確認、Python 3.9.2、pip 21.0.2... 等と出ればOK（ここでは ```/usr/local/bin``` のパスが重要、Macにプリインストールされている python3 ではなく brew によって入ったものを使う）
 
 ```
