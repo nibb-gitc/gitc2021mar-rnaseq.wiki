@@ -48,20 +48,45 @@ sudo apt install python3-pip
 4. [stringtie](https://github.com/gpertea/stringtie) から、```prepDE.py``` および ```prepDE.py3``` をダウンロードしておく
 
 5. [gffread](https://github.com/gpertea/gffread) を ```git``` および ```make``` コマンドでインストール
+* 同じ gffread ディレクトリ内にインストールされます
 ```
 git clone https://github.com/gpertea/gffread
 cd gffread
 make release
 ```
-* 同じ gffread ディレクトリ内にインストールされます
+
 
 6. [gffcompare](https://github.com/gpertea/gffcompare) を ```git``` および ```make``` コマンドでインストール
+* 同じ gffcompare ディレクトリ内にインストールされます
 ```
 git clone https://github.com/gpertea/gffcompare
 cd gffcompare
 make release
 ```
-* 同じ gffcompare ディレクトリ内にインストールされます
+
+7. miniconda を利用して [BUSCO](https://busco.ezlab.org/) をインストール　**600MBの空き容量が必要です**
+    * Minicondaは、Pythonの環境構築パッケージである Anacondaの縮小版です。必要最低限の物がパッケージされています
+    * [Anaconda](https://ja.wikipedia.org/wiki/Anaconda_(Python%E3%83%87%E3%82%A3%E3%82%B9%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3))　(Wikipedia) 
+    * [Miniconda](https://docs.conda.io/en/latest/miniconda.html)（本家）
+
+* 作業ディレクトリ miniconda を作成し、その中で作業します。
+```
+mkdir miniconda
+cd miniconda
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+bash Miniconda3-latest-Linux-x86_64.sh
+　（インストール、問いかけにはすべてyesをタイプしてEnterキーを押す）
+```
+* ホームディレクトリのminiconda3/bin 内 ```~/miniconda3/bin``` にインストールされます。各自必要なら ```.bash_profile``` などを編集してパスを追加しましょう。ここでは全てフルパスで記述します。
+```
+~/miniconda3/bin/conda init `basename ${SHELL}`
+~/miniconda3/bin/conda config --set auto_activate_base false
+
+（ここでUbutu~を再起動）
+
+conda activate base
+```
+
 
 
 1. パスを通す
