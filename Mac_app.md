@@ -89,7 +89,7 @@ export EGGNOG_DATA_DIR="${HOME}/eggnog-mapper-data"
 
 13. 以下のページから download_eggnog_data.py を保存して実行
 
-https://raw.githubusercontent.com/eggnogdb/eggnog-mapper/master/download_eggnog_data.py
+* https://raw.githubusercontent.com/eggnogdb/eggnog-mapper/master/download_eggnog_data.py
 
 ```
 /usr/local/bin/python3 download_eggnog_data.py
