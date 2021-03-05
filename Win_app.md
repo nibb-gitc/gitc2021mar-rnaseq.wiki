@@ -116,24 +116,24 @@ busco
 ### 聴講生の方へ：
 * 以降のソフトのインストールはオプションとします
 
-9. eggnog-mapper のインストール　**50GBの空き容量が必要です。**
+12. eggnog-mapper のインストール　**50GBの空き容量が必要です。**
 * pip3 をインストール
 ```
 sudo apt install python3-pip
 ```
 
-11. pip3 で eggnog-mapper をインストール（依存関係にある numpy, biopython, psutil も自動でインストールされます）
+13. pip3 で eggnog-mapper をインストール（依存関係にある numpy, biopython, psutil も自動でインストールされます）
 ```
 pip3 install eggnog-mapper
 ```
 
-12. eggnog-mapper のデータを保存するディレクトリとして、```${HOME}/eggnog-mapper-data``` を作成し、環境変数 EGGNOG_DATA_DIR を設定
+14. eggnog-mapper のデータを保存するディレクトリとして、```${HOME}/eggnog-mapper-data``` を作成し、環境変数 EGGNOG_DATA_DIR を設定
 ```
 mkdir ${HOME}/eggnog-mapper-data
 export EGGNOG_DATA_DIR="${HOME}/eggnog-mapper-data"
 ```
 
-13. 以下のページから download_eggnog_data.py を保存して実行
+15. 以下のページから download_eggnog_data.py を保存して実行
 
 * https://raw.githubusercontent.com/eggnogdb/eggnog-mapper/master/download_eggnog_data.py
 
@@ -141,6 +141,6 @@ export EGGNOG_DATA_DIR="${HOME}/eggnog-mapper-data"
 /usr/local/bin/python3 download_eggnog_data.py
 ```
 
-14. InterProScan　**25GBの空き容量が必要です**
+16. InterProScan　**25GBの空き容量が必要です**
 * インストール方法をここでは解説しません。
 * [Installation requirements](https://interproscan-docs.readthedocs.io/en/latest/InstallationRequirements.html) を見て余裕があればインストールしてみてください。
