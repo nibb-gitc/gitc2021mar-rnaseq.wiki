@@ -24,7 +24,7 @@
     * http://software.broadinstitute.org/software/igv/
   * R　
     * https://www.r-project.org/
-    * 追加のパッケージとして edgeR, dendextend, gplots が必要です。関連するパッケージも含めてインストールしてください。
+    * 追加のパッケージとして edgeR, dendextend, gplots, topGO, org.Mm.eg.db, org.Sc.sgd.db, AnnotationHub, ClusterProfiler が必要です。関連するパッケージも含めてインストールしてください。
   * 表計算ソフトウェア（必須ではありません）
     * データの閲覧にのみ使用します。
     * Excel, OpenOffice Calc, Numbers など何を使用しても構いません。
