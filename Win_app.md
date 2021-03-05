@@ -100,25 +100,25 @@ wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 bash Miniconda3-latest-Linux-x86_64.sh
 　（インストール、問いかけにはすべてyesをタイプしてEnterキーを押す）
 ```
-* ホームディレクトリのminiconda3/bin 内 ```~/miniconda3/bin``` にインストールされます。各自必要なら ```.bash_profile``` などを編集してパスを追加しましょう。ここでは全てフルパスで記述します。
+* ホームディレクトリのminiconda3/bin 内 ```~/miniconda3/bin``` にインストールされます。
 ```
 ~/miniconda3/bin/conda init `basename ${SHELL}`
 ~/miniconda3/bin/conda config --set auto_activate_base false
 
-（ここでUbutuを再起動）
+（ここでUbutuを再起動するとcondaへのパスが設定されている）
 
-~/miniconda3/bin/conda activate base
+conda activate base
 ```
 
 11. conda環境が起動した状態（プロンプト前に (base) と出ている状態）でBUSCOをインストールします。この作業には時間がかかります（30分〜）。
 ```
-~/miniconda3/bin/conda install -c bioconda -c conda-forge busco=4.1.4
+conda install -c bioconda -c conda-forge busco=5.0.0
 ```
 
 12. インストールが終了したら、conda を終了しておきます。BUSCOを利用する時に再度起動します。
 ```
-~/miniconda3/bin/conda deactivate base　（終了）
-~/miniconda3/bin/conda activate base　（起動）
+conda deactivate base　（終了）
+conda activate base　（起動）
 busco
 ```
 
