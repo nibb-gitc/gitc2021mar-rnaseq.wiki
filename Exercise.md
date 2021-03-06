@@ -1,15 +1,15 @@
 ## 演習問題
 
-### NGS一般 1, 2
+### NGSの基礎 1, 2
 * [[ex101]] -- NGS基礎復習問題集 [Nishide] => ex101
-* [[ex201]] -- IGV [Yamaguchi] => ex201
+* [[ex201]] -- IGVによる可視化 [Yamaguchi] => ex201
 
 ### RNA-seq基礎 3
 * [[ex301]] -- data import and visualization [shige] ex3 => 301
 * [[ex302]] -- MA plot [shige] ex4 => 302 
 * [[ex303]] -- Volcano plot [shige] ex16 => 303
 
-### RNA-seqの解析パイプライン transcript-based (4) and genome-based (5) pipeline
+### RNA-seq解析パイプライン transcript-based (4) and genome-based (5) pipeline
 * [[ex401]] -- Transcript-based RNA-seq pipeline: mapping-free pipeline using Salmon [shige] ex14=>401
 * [[ex402]] -- edgeR: Differential expression analysis (classic) [shige] ex5 => 402
 * [[ex403]] -- [advanced] edgeR (linear model) [shige] ex12 => 403
@@ -18,9 +18,10 @@
 ### 多変量解析
 * [[ex601]] -- Clustering and PCA [Sato] ex6 => 601
 
-### RNA-seqの解析パイプライン de novo 7
+### RNA-seq解析パイプライン de novo 7
 * [[ex701]] -- Trinity de novo assembly [shige] ex9 => 701
-* [[ex702]] -- BUSCO [shige] New
+* [[ex702]] -- BUSCO 練習 [shige] New
+* [[ex703]] -- BUSCO によるtranscritomeの評価 [shige] New
 
 ### アノテーションやGene Ontology解析
 * [[ex10]] -- Gene set analysis [shige] 801 ? 内山さん新問題？
