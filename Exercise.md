@@ -9,17 +9,18 @@
 * [[ex302]] -- MA plot [shige] ex4 => 302 
 * [[ex303]] -- Volcano plot [shige] ex16 => 303
 
-### RNA-seqの解析パイプライン 4, 5, 7
+### RNA-seqの解析パイプライン transcript-based (4) and genome-based (5) pipeline
 * [[ex401]] -- Transcript-based RNA-seq pipeline: mapping-free pipeline using Salmon [shige] ex14=>401
 * [[ex402]] -- edgeR: Differential expression analysis (classic) [shige] ex5 => 402
 * [[ex403]] -- [advanced] edgeR (linear model) [shige] ex12 => 403
 * [[ex501]] -- Genome-based RNA-seq pipeline (mapping and counting) [Yamaguchi] => 501
-* [[ex701]] -- Trinity de novo assembly [shige] ex9 => 701
-* [[ex702]] -- BUSCO [shige] New
-
 
 ### 多変量解析
 * [[ex601]] -- Clustering and PCA [Sato] ex6 => 601
+
+### RNA-seqの解析パイプライン de novo 7
+* [[ex701]] -- Trinity de novo assembly [shige] ex9 => 701
+* [[ex702]] -- BUSCO [shige] New
 
 ### アノテーションやGene Ontology解析
 * [[ex10]] -- Gene set analysis [shige] 801 ? 内山さん新問題？
