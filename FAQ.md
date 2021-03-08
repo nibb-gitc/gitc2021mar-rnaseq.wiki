@@ -20,14 +20,14 @@ $ cp /home/courset1/data/IU/etec_1.fq ./
 
 （方法２）フルのデータセットは以下からダウンロードできるのでそこから復活する。
 
-  * http://www.nibb.ac.jp/cproom/gitc/nibb_gitc_rnaseq_20200604.tar.gz
+  * https://www.nibb.ac.jp/cproom/gitc/nibb_gitc_rnaseq_20210310.tar.gz
 
 bias5環境にて
 ```
 $ mkdir download
 $ cd download
-$ wget http://www.nibb.ac.jp/cproom/gitc/nibb_gitc_rnaseq_20200604.tar.gz
-$ tar xzvf nibb_gitc_rnaseq_20200604.tar.gz
+$ wget https://www.nibb.ac.jp/cproom/gitc/nibb_gitc_rnaseq_20210310.tar.gz
+$ tar xzvf nibb_gitc_rnaseq_20210310.tar.gz
 ```
 downloadディレクトリ以下にオリジナルのdataディレクトリが解凍されます。
 
