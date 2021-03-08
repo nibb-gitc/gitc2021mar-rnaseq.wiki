@@ -87,7 +87,14 @@ git clone https://github.com/TransDecoder/TransDecoder
  tar zxvf seqkit_linux_amd64.tar.gz
 ```
 
-10. miniconda を利用して [BUSCO](https://busco.ezlab.org/) をインストール　**4GBの空き容量が必要です**
+10. [NCBI SRA toolkit](https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software) ここから Ubuntu Linux64 bit architecture をダウンロードして解凍する。
+* 下記のコマンドでできる ```sratoolkit.2.10.9-ubuntu64/bin``` の下にソフトウェアができる
+
+```
+tar zxvf sratoolkit.2.10.9-ubuntu64.tar.gz
+```
+
+11. miniconda を利用して [BUSCO](https://busco.ezlab.org/) をインストール　**4GBの空き容量が必要です**
     * Minicondaは、Pythonの環境構築パッケージである Anacondaの縮小版です。必要最低限の物がパッケージされています
     * [Anaconda](https://ja.wikipedia.org/wiki/Anaconda_(Python%E3%83%87%E3%82%A3%E3%82%B9%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3))　(Wikipedia) 
     * [Miniconda](https://docs.conda.io/en/latest/miniconda.html)（本家）
@@ -110,12 +117,12 @@ bash Miniconda3-latest-Linux-x86_64.sh
 conda activate base
 ```
 
-11. conda環境が起動した状態（プロンプト前に (base) と出ている状態）でBUSCOをインストールします。この作業には時間がかかります（30分〜）。
+12. conda環境が起動した状態（プロンプト前に (base) と出ている状態）でBUSCOをインストールします。この作業には時間がかかります（30分〜）。
 ```
 conda install -c bioconda -c conda-forge busco=5.0.0
 ```
 
-12. インストールが終了したら、conda を終了しておきます。BUSCOを利用する時に再度起動します。
+13. インストールが終了したら、conda を終了しておきます。BUSCOを利用する時に再度起動します。
 ```
 conda deactivate base　（終了）
 conda activate base　（起動）
@@ -125,24 +132,24 @@ busco
 ### 聴講生の方へ：
 * 以降のソフトのインストールはオプションとします
 
-13. eggnog-mapper のインストール　**50GBの空き容量が必要です。**
+14. eggnog-mapper のインストール　**50GBの空き容量が必要です。**
 * pip3 をインストール
 ```
 sudo apt install python3-pip
 ```
 
-14. pip3 で eggnog-mapper をインストール（依存関係にある numpy, biopython, psutil も自動でインストールされます）
+15. pip3 で eggnog-mapper をインストール（依存関係にある numpy, biopython, psutil も自動でインストールされます）
 ```
 pip3 install eggnog-mapper
 ```
 
-15. eggnog-mapper のデータを保存するディレクトリとして、```${HOME}/eggnog-mapper-data``` を作成し、環境変数 EGGNOG_DATA_DIR を設定
+16. eggnog-mapper のデータを保存するディレクトリとして、```${HOME}/eggnog-mapper-data``` を作成し、環境変数 EGGNOG_DATA_DIR を設定
 ```
 mkdir ${HOME}/eggnog-mapper-data
 export EGGNOG_DATA_DIR="${HOME}/eggnog-mapper-data"
 ```
 
-16. 以下のページから download_eggnog_data.py を保存して実行
+17. 以下のページから download_eggnog_data.py を保存して実行
 
 * https://raw.githubusercontent.com/eggnogdb/eggnog-mapper/master/download_eggnog_data.py
 
@@ -150,6 +157,6 @@ export EGGNOG_DATA_DIR="${HOME}/eggnog-mapper-data"
 python3 download_eggnog_data.py
 ```
 
-17. InterProScan　**25GBの空き容量が必要です**
+18. InterProScan　**25GBの空き容量が必要です**
 * インストール方法をここでは解説しません。
 * [Installation requirements](https://interproscan-docs.readthedocs.io/en/latest/InstallationRequirements.html) を見て余裕があればインストールしてみてください。
