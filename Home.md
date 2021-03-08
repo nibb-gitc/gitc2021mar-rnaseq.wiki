@@ -38,7 +38,7 @@ The copyright of the lecture materials belongs to the National Institute for Bas
 
 ### 練習問題・実戦演習
 
-* [[Exercises]]
+* [[Exercise]]
 
 ### サンプルデータ
 
