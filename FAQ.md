@@ -36,7 +36,7 @@ downloadディレクトリ以下にオリジナルのdataディレクトリが�
 rsyncは途中でコピーが止まった場合、再開(resume）できるのがメリット。
 
 ```
-$ rsync -avH couseXX@bias5.nibb.ac.jp:data ./
+$ rsync -avH couseXX@bias5.nibb.ac.jp:~/gitc/data ./
 ```
 
 
