@@ -31,7 +31,7 @@
 * [RNA-seq：ゲノムベース (RNA-seq analysis pipeline: Genome-based)](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/textbook/5_RNA-Seq%20genome%20base.pdf)
 * [多変量解析 (Multivariate analysis)](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/textbook/6_NIBB_training_course_2021Mar_MS_p-h_v1.pdf)
 * [RNA-seq：_de novo_ (RNA-seq analysis pipeline: _de novo_)](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/textbook/7_GITC2103-RNAseqDeNovo_HO.pdf)
-* [Gene Ontology 解析 (Gene Ontology analysis)](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/textbook/8_GO_analysis.pdf)
+* [Gene Ontology 解析 (Gene Ontology analysis)](https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/textbook/8_GO_analysis.pdf)(3/9 8:30更新)
 
 講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは重信教授まで (shige@nibb.ac.jp)<br> 
 The copyright of the lecture materials belongs to the National Institute for Basic Biology, Japan.<br>Unauthorized reproduction or commercial use is prohibited.<br>For inquiries such as quotations, please contact Professor Shigenobu (shige@nibb.ac.jp).
