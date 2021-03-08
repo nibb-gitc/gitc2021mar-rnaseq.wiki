@@ -25,7 +25,7 @@
 
 ### アノテーションやGene Ontology解析
 * [[ex801]] -- Gene set analysis [shige] 801 ? 内山さん新問題？
-* [[旧GO解析演習問題|]] -- GO enrichment analysis with ErmineJ [shige] ErmineJを用いたGO解析 Javaのバージョンに依存するため注意 [[参考資料(ErmineJ)|https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/textbook/old_GO_analysis.pdf]]
+* [[ErmineJ]] -- GO enrichment analysis with ErmineJ [shige] ErmineJを用いたGO解析 Javaのバージョンに依存するため注意 [[参考資料(ErmineJ)|https://github.com/nibb-gitc/gitc2021mar-rnaseq/blob/main/textbook/old_GO_analysis.pdf]]
 
 
 Notes: 
