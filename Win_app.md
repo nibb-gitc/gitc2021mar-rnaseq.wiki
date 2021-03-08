@@ -87,7 +87,7 @@ git clone https://github.com/TransDecoder/TransDecoder
  tar zxvf seqkit_linux_amd64.tar.gz
 ```
 
-10. [NCBI SRA toolkit](https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software) ここから Ubuntu Linux64 bit architecture をダウンロードして解凍する。
+10. [NCBI SRA toolkit](https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software) から Ubuntu Linux64 bit architecture をダウンロードして解凍する。
 * 下記のコマンドでできる ```sratoolkit.2.10.9-ubuntu64/bin``` の下にソフトウェアができる
 
 ```
