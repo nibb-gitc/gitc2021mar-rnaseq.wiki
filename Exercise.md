@@ -24,7 +24,7 @@
 * [[ex703]] -- BUSCO によるtranscritomeの評価 [shige] New
 
 ### アノテーションやGene Ontology解析
-* [[ex10]] -- Gene set analysis [shige] 801 ? 内山さん新問題？
+* [[ex801]] -- Gene set analysis [shige] 801 ? 内山さん新問題？
 * [[ex11]] -- GO enrichment analysis with ErmineJ [shige] => 廃止？参考資料として残す？
 
 
