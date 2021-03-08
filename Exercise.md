@@ -18,8 +18,8 @@
 ### 多変量解析
 * [[ex601]] -- Clustering and PCA [Sato]
 
-### RNA-seq解析パイプライン de novo 7
-* [[ex701]] -- Trinity de novo assembly [shige]
+### RNA-seq解析パイプライン _de_ _novo_ 7
+* [[ex701]] -- Trinity _de_ _novo_ assembly [shige]
 * [[ex702]] -- BUSCO 練習 [shige]
 * [[ex703]] -- BUSCO によるtranscritomeの評価 [shige]
 
