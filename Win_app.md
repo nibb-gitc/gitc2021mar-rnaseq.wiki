@@ -147,7 +147,7 @@ export EGGNOG_DATA_DIR="${HOME}/eggnog-mapper-data"
 * https://raw.githubusercontent.com/eggnogdb/eggnog-mapper/master/download_eggnog_data.py
 
 ```
-/usr/local/bin/python3 download_eggnog_data.py
+python3 download_eggnog_data.py
 ```
 
 17. InterProScan　**25GBの空き容量が必要です**
