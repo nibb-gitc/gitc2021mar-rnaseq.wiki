@@ -24,7 +24,7 @@
 * [[ex703]] -- BUSCO によるtranscritomeの評価 [shige]
 
 ### アノテーションやGene Ontology解析
-* [[ex801]] -- Annotation by similarity based methods [uchiyama]
+* [[ex801]] -- Annotation using similarity based methods [uchiyama]
 * [[ex802]] -- GO enrichment analysis (with public annotation) [uchiyama]
 * [[ex803]] -- GO enrichment analysis (with user annotation) [uchiyama]
 
