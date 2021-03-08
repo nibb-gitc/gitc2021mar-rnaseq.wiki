@@ -43,7 +43,7 @@ less などで、Trinity_Daikon.fasta の中身を確認しよう。エントリ
 ダウンロード
 * ftp://ftp.arabidopsis.org/home/tair/Genes/TAIR10_genome_release/TAIR10_blastsets/TAIR10_pep_20110103_representative_gene_model_updated
 
-（このファイルは、~/gitc/data/EX/ex17/ ディレクトリにもコピーしてある）。
+（このファイルは、~/gitc/data/EX/case4/ ディレクトリにもコピーしてある）。
 
 ダウンロードしたファイルを''TAIR10.pep''の名前に変更。
 
@@ -63,7 +63,7 @@ $ blastx -query Trinity_Daikon.fasta -db TAIR10.pep -num_threads 1 \
        -evalue 1.0e-8 -outfmt 6 > blastx_results.txt
 ```
 
-計算に時間がかかるため、参考のため、あらかじめ計算済みの結果をdataディレクトリに保存しておいた。~/gitc/data/EX/ex17/blastx_results.txt
+計算に時間がかかるため、参考のため、あらかじめ計算済みの結果をdataディレクトリに保存しておいた。~/gitc/data/EX/case4/blastx_results.txt
 
 less などで blastx_results.txt の中身を確認しておこう。
 
@@ -116,7 +116,7 @@ blastx_results_tophit.txt は、ヒットしたAdabidopsisのIDが記録され�
 
 * ftp://ftp.arabidopsis.org/home/tair/Genes/TAIR10_genome_release/TAIR10_functional_descriptions
 
-（このファイルは、~/gitc/data/EX/ex17/ ディレクトリにもコピーしてある）。
+（このファイルは、~/gitc/data/EX/case4/ ディレクトリにもコピーしてある）。
 
 blastx_results_tophit.txt に TAIR10_functional_descriptions のアノテーション情報を付加する短い Ruby scriptを用意した。
 
