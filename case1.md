@@ -341,4 +341,9 @@ MDS plotを行なうと、ライブラリ間の発現パターンの類似性を
 plotMDS(D)
 ```
 
+## Revision History
+
+### 2021-3-10
+
+* count table作成に、salmon quantmerge を使う方法へ変更。以前のrubyスクリプトの方法も記載は残してある。
 
