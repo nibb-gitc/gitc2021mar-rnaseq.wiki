@@ -1,6 +1,6 @@
 # Case study 1: Transcript-based RNA-seq pipeline
 
-updated: Mar 4, 2021
+updated: Mar 10, 2021
 
 Copyright: Shuji Shigenobu <shige@nibb.ac.jp> (NIBB)
 
@@ -132,12 +132,12 @@ quant.sf が結果ファイル。中身を確認しておきましょう。
 D1_R1.fastq D2_R1.fastq D3_R1.fastq L1_R1.fastq L2_R1.fastq L3_R1.fastq ６つのシーケンスファイルすべてについて、同様にマッピングを行なう。
 
 ```
-$ salmon quant -i At.reference_transcripts.salmon.idx -l A -o salmon_out_D1 -p 2 -r data/EX/case1/IlluminaReads/D1_R1.fastq --fldMean 200 --fldSD 50
-$ salmon quant -i At.reference_transcripts.salmon.idx -l A -o salmon_out_D2 -p 2 -r data/EX/case1/IlluminaReads/D2_R1.fastq --fldMean 200 --fldSD 50
-$ salmon quant -i At.reference_transcripts.salmon.idx -l A -o salmon_out_D3 -p 2 -r data/EX/case1/IlluminaReads/D3_R1.fastq --fldMean 200 --fldSD 50
-$ salmon quant -i At.reference_transcripts.salmon.idx -l A -o salmon_out_L1 -p 2 -r data/EX/case1/IlluminaReads/L1_R1.fastq --fldMean 200 --fldSD 50
-$ salmon quant -i At.reference_transcripts.salmon.idx -l A -o salmon_out_L2 -p 2 -r data/EX/case1/IlluminaReads/L2_R1.fastq --fldMean 200 --fldSD 50
-$ salmon quant -i At.reference_transcripts.salmon.idx -l A -o salmon_out_L3 -p 2 -r data/EX/case1/IlluminaReads/L3_R1.fastq --fldMean 200 --fldSD 50
+$ salmon quant -i At.reference_transcripts.salmon.idx -l A -o salmon_out_D1 -p 2 -r ~/gitc/data/EX/case1/IlluminaReads/D1_R1.fastq --fldMean 200 --fldSD 50
+$ salmon quant -i At.reference_transcripts.salmon.idx -l A -o salmon_out_D2 -p 2 -r ~/gitc/data/EX/case1/IlluminaReads/D2_R1.fastq --fldMean 200 --fldSD 50
+$ salmon quant -i At.reference_transcripts.salmon.idx -l A -o salmon_out_D3 -p 2 -r ~/gitc/data/EX/case1/IlluminaReads/D3_R1.fastq --fldMean 200 --fldSD 50
+$ salmon quant -i At.reference_transcripts.salmon.idx -l A -o salmon_out_L1 -p 2 -r ~/gitc/data/EX/case1/IlluminaReads/L1_R1.fastq --fldMean 200 --fldSD 50
+$ salmon quant -i At.reference_transcripts.salmon.idx -l A -o salmon_out_L2 -p 2 -r ~/gitc/data/EX/case1/IlluminaReads/L2_R1.fastq --fldMean 200 --fldSD 50
+$ salmon quant -i At.reference_transcripts.salmon.idx -l A -o salmon_out_L3 -p 2 -r ~/gitc/data/EX/case1/IlluminaReads/L3_R1.fastq --fldMean 200 --fldSD 50
 ```
 
 # Differential expression analysis using edgeR
