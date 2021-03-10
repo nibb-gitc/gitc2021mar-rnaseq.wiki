@@ -144,6 +144,8 @@ $ salmon quant -i At.reference_transcripts.salmon.idx -l A -o salmon_out_L3 -p 2
 
 ## Prepare count matrix
 
+注）以下のrubyスクリプトを使ったカウントマトリックスの作成法よりも、レクチャーで紹介したように新しい、salmon quantmerge の方法を推奨します。内容更新します。少々お待ちください。2021-3-10 PM6:00
+
 このあとの解析がしやすいように、サンプルごとに別々のファイルに記録されているsalmonのカウントデータを、ひとつのファイルにまとめる。edgeRは、TPMでなくカウントデータを入力としなければいけない。それぞれの、quant.sf　ファイルの、NumReads カラムを抜き出す。この作業にはやや煩雑なテキストデータ処理を要するので、筆者が用意したRubyスクリプトmerge_salmon_quant.rb`を使って欲しい。スクリプトは、~/gitc/data/EX/case1/ にある。
 
 ```
