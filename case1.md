@@ -232,13 +232,13 @@ AT1G01060.1             0             1
 > new.colnames <- sub("salmon_out_", "", colnames(dat))
 > colnames(dat) <- new.colnames
 > head(dat)
-
-            D1 D2 D3 L1 L2 L3
-AT1G01010.1  6  5  5  0  4  1
-AT1G01020.1  2  3 10  4  2  8
-AT1G01030.1  2  2  0  0  0  5
-AT1G01040.2 11 22  9  8 10 10
-AT1G01050.1 22 17 12 35 28 15
+              D1 D2     D3 L1     L2 L3
+AT5G67620.1 0.00  0  0.000  0  0.000  1
+AT5G67580.1 5.02  5  2.202 11  5.289  8
+AT5G67550.1 0.00  0  0.000  0  0.000  0
+AT5G67540.2 2.00  3  3.000  7  2.000  3
+AT5G67520.1 2.00  2  0.000  0  3.000  0
+AT5G67490.1 2.00  8 10.000 14 11.000 11
 ```
 
 OK.
@@ -275,12 +275,12 @@ scatter plot を描いてみよう
 
 > D$samples                                
    group lib.size norm.factors
-D1     D   361691    0.9436719
-D2     D   311297    1.0367666
-D3     D   410178    0.8524095
-L1     L   455588    0.9706589
-L2     L   378548    1.0408683
-L3     L   349357    1.1868267
+D1     D   232200    1.0902235
+D2     D   211877    1.0865568
+D3     D   237463    1.0633594
+L1     L   362196    0.9137676
+L2     L   316769    0.9182738
+L3     L   328381    0.9461152
 
 # dump normalized count data
 > D.cpm.tmm <- cpm(D, normalized.lib.size=T)
@@ -292,12 +292,12 @@ L3     L   349357    1.1868267
 ```R
 > D <- estimateCommonDisp(D)                # estimate common dispersion
 > D$common.dispersion
-[1] 0.05574236
+[1] 0.02656185
 
 > D <- estimateTagwiseDisp(D)               # estimate tagwise dispersion
 > summary(D$tagwise.dispersion)
     Min.  1st Qu.   Median     Mean  3rd Qu.     Max. 
-0.000871 0.000871 0.026900 0.059340 0.067680 1.029000 
+0.000415 0.011661 0.032213 0.095506 0.143547 1.299024 
 
 > de <- exactTest(D, pair=c("D", "L"))      # significance test to find differentially expressed genes
 > topTags(de)                               # view the most significant genes
@@ -323,9 +323,9 @@ edgeRの command `decideTestsDGE`も便利。
 使い方例
 > summary(decideTestsDGE(de, p.value=0.01, lfc=1))
          L-D
-Down     511
-NotSig 25981
-Up       924
+Down     513
+NotSig 25867
+Up       922
 ```
 
 (edgeRのバージョンによって多少結果は異なる)。
