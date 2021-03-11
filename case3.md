@@ -205,37 +205,41 @@ salmon_out_DRR168794
 ## Expression analysis using edgeR
 ### Prepare count matrix
 
-このあとの解析がしやすいように、サンプルごとに別々のファイルに記録されているsalmonのカウントデータを、ひとつのファイルにまとめる。edgeRは、TPMでなくカウントデータを入力としなければいけない。それぞれの、quant.sf　ファイルの、NumReads カラムを抜き出す。この作業にはやや煩雑なテキストデータ処理を要するので、筆者が用意したRubyスクリプト([[case1]]でも利用)、merge_salmon_quant.rbを使って欲しい。スクリプトは、~/gitc/data/EX/case1/ にある。
+このあとの解析がしやすいように、サンプルごとに別々のファイルに記録されているsalmonのカウントデータを、ひとつのファイルにまとめる。salmon quantmerge サブコマンドを使う。salmon.quant.matrix.txt　ファイルに書き出すことにする。
+
 
 ```
-(使い方)
-$ruby merge_salmon_quant.rb dir1 dir2 dir3 ...
-(dir1, dir2 はsalmonの出力ディレクトリ。それぞれ、quant.sf ファイルが含まれていることを前提としている)
-
-(今回のケースでの実行例)
-ruby merge_salmon_quant.rb salmon_out_DRR168786 salmon_out_DRR168787 salmon_out_DRR168788 salmon_out_DRR168789 salmon_out_DRR168790 salmon_out_DRR168791 salmon_out_DRR168792 salmon_out_DRR168793 salmon_out_DRR168794 >  salmon.quant.matrix.txt
+$salmon quantmerge --column numreads -o salmon.quant.matrix.txt --quants salmon_out_DRR168786 salmon_out_DRR168787 salmon_out_DRR168788 salmon_out_DRR168789 salmon_out_DRR168790 salmon_out_DRR168791 salmon_out_DRR168792 salmon_out_DRR168793 salmon_out_DRR168794
 ```
 
 output: salmon.quant.matrix.txt
 
 ```
-(ヘッダ省略）
-id      salmon_out_DRR168786    salmon_out_DRR168787    salmon_out_DRR168788    salmon_out_DRR168789    salmon_out_DRR168790    salmon_out_DRR168791    salmon_out_DRR168792    salmon_out_DRR168793    salmon_out_DRR168794
-AT1G01010.1     5.000   5.000   5.000   6.000   7.000   11.000  0.000   0.000   4.000
-AT1G01020.1     2.000   3.000   9.000   6.000   10.000  5.000   6.000   4.000   2.000
-AT1G01030.1     2.000   2.000   0.000   2.000   2.000   0.000   0.000   0.000   0.000
-...
+$head salmon.quant.matrix.txt
+Name	salmon_out_DRR168786	salmon_out_DRR168787	salmon_out_DRR168788	salmon_out_DRR168789	salmon_out_DRR168790	salmon_out_DRR168791	salmon_out_DRR168792	salmon_out_DRR168793	salmon_out_DRR168794
+AT5G67620.1	0	0	0	0	0	0	0	0	0
+AT5G67580.1	5	5	2.185	9	11.809	12.082	13	11.865	5
+AT5G67550.1	0	0	0	0	0	1	0	0	0
+AT5G67540.2	2	2	3	12	5	6	9	7	2
+AT5G67520.1	2	2	0	2	3	0	4	0	3
+AT5G67490.1	2	8	10	9	10	6	12	14	11
+AT5G67460.1	0	0	1	0	0	1	4	0	0
+AT5G67450.1	0	0	1	3	0	1	0	0	1
+AT5G67440.1	3	2	9	8	9	10	16	15	9
 ```
 
 ## Analysis with edgeR
 
 ### 準備
 
-ここからRでの解析。カレントディレクトリに移動する必要がある。GUIの場合、メニューの、その他＞作業ディレクトリの変更... 
-setwdコマンドも使える。
+ここからRでの解析。RをローカルPCで解析する場合、salmon.quant.matrix.txt をサーバからコピーしておく。scpを使用。
+
+Rを起動し、scpのあるディレクトリで作業をする。setwdコマンドなどを使ってワーキングディレクトリを設定する。
+
 [R]
+（例）
 ```R
-setwd("~/case3")
+setwd("~/Documents／case3")
 ```
 (作業ディレクトリが上記と異なる場合は各自の環境に合わせて入力すること)
 
