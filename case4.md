@@ -75,7 +75,7 @@ sort -k1,1 -s -u blastx_results.txt > blastx_results_tophit.txt
 ```
 
 〜〜〜参考〜〜〜
-同じことを実現するのpython scriptも書いてみました。
+同じことを実現する（トップヒットのみを抽出する）、python scriptも示しておく。
 
 ```python
 imput_file = "blastx_results.txt"
@@ -119,7 +119,7 @@ $ wc blastx_results_tophit.txt
 
 Ans. 91.4%
 
-## Enrich annotation
+## Populate annotations
 
 blastx_results_tophit.txt は、ヒットしたAdabidopsisのIDが記録されているのみなので、具体的になんという名前のどのような機能の遺伝子なのかはいちいちデータベースを検索しなければわからない。これらの情報を追記したいというニーズは大きいだろう。
 
