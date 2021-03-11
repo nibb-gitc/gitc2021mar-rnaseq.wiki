@@ -143,8 +143,9 @@ less コマンドstringtie_count/2D2L_rep2/2D2L_rep2.gtf 等gtfの中身を確�
 prepDE.py を使う。(stringtie開発者がedgeR / DEseq2用に提供)
 
 ```
-$ python prepDE.py -i stringtie_count
+$ python2 prepDE.py -i stringtie_count
 ```
+
 Results => transcript_count_matrix.csv, gene_count_matrix.csv
 
 less コマンドで確認
