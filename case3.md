@@ -87,18 +87,16 @@ prefetch DRR168787 DRR168788 DRR168789 DRR168790
 ```
 prefetch に -p オプションをつけると進行の度合いが表示されるのでオススメです。
 
-sraフォーマットのファイルがダウンロードされる。ダウンロードされたファイルは、sratoolkitのデフォルト設定では、~/ncbi/public/sra に保存される。
+sraフォーマットのファイルがダウンロードされる。ダウンロードされたファイルは、カレントディレクトリにそれぞれのIDのディレクトリの下に保存される。
 
-9 file全てダウンロードしよう。ダウンロードが完了したらカレントディレクトリにコピーしよう。
+注）以前のバージョンのsratoolkitのデフォルト設定では、~/ncbi/public/sra に保存される。という挙動だった。sratoolkitのバージョンに注意。
 
-```
-cp ~/ncbi/public/sra/DRR1687*.sra ./
-```
+9 file全てダウンロードしよう。
 
 次に、sraフォーマットをfastqに変換しよう。
 
 ```
-fastq-dump --split-files --origfmt  DRR168786.sra
+fastq-dump --split-files --origfmt  DRR168786/DRR168786.sra
 ```
 
 今回はpaird-endライブラリなので、それぞれRead1, Read2のファイルが生成される。
@@ -109,7 +107,7 @@ fastq-dump --split-files --origfmt  DRR168786.sra
 9 file全てについて、fastq変換をしよう。上記コマンドをDRR168786.sraの部分だけ変えて８回繰り返しても良いが、シェルスクリプトを使うと便利。
 
 ```bash
-for f in DRR1687*sra
+for f in DRR1687*/*sra
 do
   fastq-dump --split-files --origfmt $f
 done
@@ -375,3 +373,9 @@ heatmap.2(as.matrix(logcpm.top200), col=heatmapColors, scale="row", trace="none"
 ```
 
 <img src="https://raw.githubusercontent.com/nibb-gitc/gitc2019mar-rnaseq/master/images4wiki/prac3-heatmap3.png" width="480">
+
+## Revision History
+
+### 2021-3-11
+
+* minor updates.
