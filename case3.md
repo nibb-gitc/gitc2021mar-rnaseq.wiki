@@ -256,22 +256,23 @@ library(gplots)
 ```R
 library(edgeR)
 tab <- read.delim("salmon.quant.matrix.txt", comment.char="#", row.names=1)
-colnames(tab) <- c("DRR168786", "DRR168787", "DRR168788", "DRR168789", "DRR168790", "DRR168791", "DRR168792", "DRR168793", "DRR168794")
-treat <-factor(c(rep("2D", 3), rep("4D", 3), rep("2D2L", 3)))
+new.colnames <- sub("salmon_out_", "", colnames(tab))
+colnames(tab) <- new.colnames
+treat <- factor(c(rep("2D", 3), rep("4D", 3), rep("2D2L", 3)))
 treat <- relevel(treat, ref="2D")
 dat <- DGEList(tab, group=treat)
 dat <- calcNormFactors(dat, method="TMM")
 dat$samples
           group lib.size norm.factors
-DRR168786    2D   238144    1.0602971
-DRR168787    2D   217460    1.0614850
-DRR168788    2D   244953    1.0300861
-DRR168789    4D   306532    1.0297365
-DRR168790    4D   369546    1.0407085
-DRR168791    4D   295835    1.0318780
-DRR168792  2D2L   478921    0.9354238
-DRR168793  2D2L   367523    0.9051940
-DRR168794  2D2L   321147    0.9211946
+DRR168786    2D   233143    1.0753172
+DRR168787    2D   212285    1.0847719
+DRR168788    2D   238443    1.0507711
+DRR168789    4D   300049    1.0496378
+DRR168790    4D   361092    1.0118684
+DRR168791    4D   288957    1.0429869
+DRR168792  2D2L   473029    0.9035653
+DRR168793  2D2L   362166    0.9036133
+DRR168794  2D2L   316781    0.9020538
 ```
 
 ## MDS plot
