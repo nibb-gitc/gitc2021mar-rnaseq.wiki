@@ -59,7 +59,7 @@ $ makeblastdb -in TAIR10.pep -dbtype prot -parse_seqids
 ## Similarity search with BLAST
 
 ```
-$ blastx -query Trinity_Daikon.fasta -db TAIR10.pep -num_threads 1 \
+$ blastx -query Trinity_Daikon.fasta -db TAIR10.pep -num_threads 4 \
        -evalue 1.0e-8 -outfmt 6 > blastx_results.txt
 ```
 
