@@ -144,7 +144,7 @@ $ salmon quant -i At.reference_transcripts.salmon.idx -l A -o salmon_out_L3 -p 2
 
 ## Prepare count matrix
 
-サンプルごとに別々のファイル(quant.sf)に記録されているsalmonのカウントデータを、ひとつのファイルにまとめる。edgeRは、TPMでなくカウントデータを入力としなければいけない。それぞれの、quant.sf　ファイルの、NumReads カラムを抜き出す。salmon のquantmergeサブコマンドを使う。salmon_count_merged.txt　という名前のファイルに出力することにする。
+サンプルごとに別々のファイル(quant.sf)に記録されているsalmonのカウントデータを、ひとつのファイルにまとめる。edgeRは、TPMでなくカウントデータを入力としなければいけない。それぞれの、quant.sf　ファイルの、NumReads カラムを抜き出す。salmon のquantmergeサブコマンドを使う。salmon_quant.txt　という名前のファイルに出力することにする。
 
 salmon quantmerge の使い方
 
@@ -156,13 +156,13 @@ salmon quant merge --column numreads -o OUTPUT --quants DIR1 DIR2 ...
 * --quants : 抽出したいquant.sf を含むディレクトリの名前　複数スペースで区切って列挙する。
 
 ```bash
-$salmon quantmerge --column numreads -o salmon_count_merged.txt --quants salmon_out_D1 salmon_out_D2 salmon_out_D3 salmon_out_L1 salmon_out_L2 salmon_out_L3
+$salmon quantmerge --column numreads -o salmon_quant.txt --quants salmon_out_D1 salmon_out_D2 salmon_out_D3 salmon_out_L1 salmon_out_L2 salmon_out_L3
 ```
 
-出力結果のsalmon_count_merged.txt を確認しよう
+出力結果のsalmon_quant.txt を確認しよう
 
 ```
-$ head salmon_count_merged.txt
+$ head salmon_quant.txt
 Name	salmon_out_D1	salmon_out_D2	salmon_out_D3	salmon_out_L1	salmon_out_L2	salmon_out_L3
 AT5G67620.1	0	0	0	0	0	1
 AT5G67580.1	5.02	5	2.202	11	5.289	8
@@ -177,9 +177,11 @@ AT5G67440.1	3	2	9	15	10	5
 ```
 
 
-注）以下は前回のコースまでに使ったrubyスクリプトを使ったカウントマトリックスの作成法です。参考までに記録を残しておきます。（スクリプトは改造して色々と応用が効くので）
 〜〜〜参考スタート〜〜〜
-このあとの解析がしやすいように、サンプルごとに別々のファイルに記録されているsalmonのカウントデータを、ひとつのファイルにまとめる。edgeRは、TPMでなくカウントデータを入力としなければいけない。それぞれの、quant.sf　ファイルの、NumReads カラムを抜き出す。この作業にはやや煩雑なテキストデータ処理を要するので、筆者が用意したRubyスクリプトmerge_salmon_quant.rb`を使って欲しい。スクリプトは、~/gitc/data/EX/case1/ にある。
+
+注）以下は前回のコースまでに使ったrubyスクリプトを使ったカウントマトリックスの作成法です。今回は上記の通りsalmon quantmerge で同じことが実現できますので、rubyスクリプトは不要です。ただ、参考までに記録を残しておきます。（スクリプトは改造して応用が効くので、参考したい方のために）。
+
+サンプルごとに別々のファイルに記録されているsalmonのカウントデータを、ひとつのファイルにまとめる。edgeRは、TPMでなくカウントデータを入力としなければいけない。それぞれの、quant.sf　ファイルの、NumReads カラムを抜き出す。この作業にはやや煩雑なテキストデータ処理を要するので、筆者が用意したRubyスクリプトmerge_salmon_quant.rb`を使って欲しい。スクリプトは、~/gitc/data/EX/case1/ にある。
 
 ```
 (使い方)
