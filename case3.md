@@ -359,13 +359,13 @@ heatmap.2(as.matrix(logcpm.top200), col=heatmapColors, scale="row", trace="none"
 ```R
 > mycl <- cutree(hcl.genes, k=4)
 > head(mycl)
-AT2G34430.1 AT1G29920.1 AT5G54770.1 AT3G54890.1 AT1G29910.1 AT2G34420.1
-          1           1           2           2           2           2
+AT2G34430.1 AT1G29920.1 AT5G54770.1 AT3G54890.1 AT1G29910.1 AT2G34420.1 
+          1           1           1           2           1           1 
 
 > table(mycl)
 mycl
- 1  2  3  4
-36 82 57 25
+ 1  2  3  4 
+78 43 55 24 
 ```
 
 このグルーピング結果も合わせてヒートマップ図に描画する。
@@ -383,4 +383,4 @@ heatmap.2(as.matrix(logcpm.top200), col=heatmapColors, scale="row", trace="none"
 
 ### 2021-3-11
 
-* minor updates.
+* minor updates. 今回のコースの環境に合わせてアップデート。
