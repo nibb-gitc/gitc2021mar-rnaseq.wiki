@@ -33,9 +33,9 @@
       * org.Sc.sgd.db
       * AnnotationHub
       * clusterProfiler
-      * ggnewscale
-      * ggridges
-      * ggupset<br>
+      * ggnewscale (3/11追加)
+      * ggridges (3/11追加)
+      * ggupset (3/11追加)<br>
       が必要です。関連するパッケージも含めてインストールしてください。
   * 表計算ソフトウェア（必須ではありません）
     * データの閲覧にのみ使用します。
