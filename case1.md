@@ -349,3 +349,6 @@ plotMDS(D)
 
 * count table作成に、salmon quantmerge を使う方法へ変更。以前のrubyスクリプトの方法も記載は残してある。
 
+### 2021-3-11
+
+* minor changes. Salmon 1.4, R 4.0.4 今回のトレーニングコースの環境での実行結果を反映。
