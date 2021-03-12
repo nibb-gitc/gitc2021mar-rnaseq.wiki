@@ -29,6 +29,7 @@ brew install sratoolkit
 brew install samtools
 brew install salmon
 brew install hisat2
+brew install stringtie
 brew install gffcompare
 brew install blast
 brew install diamond
